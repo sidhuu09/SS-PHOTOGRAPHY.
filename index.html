@@ -2,544 +2,717 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff">
 
-  <title>SS PHOTOGRAPHY | Wedding & Event Photography</title>
-  <meta name="description" content="SS PHOTOGRAPHY offers wedding, pre-wedding, birthday, portrait and event photography. Contact us to capture your special moments.">
-  <meta name="theme-color" content="#090909">
+<title>SS PHOTOGRAPHY | Photo Selection & Online Albums</title>
 
-  <style>
-    :root {
-      --gold: #d4af37;
-      --gold-light: #f2d98a;
-      --black: #090909;
-      --card: #171717;
-      --white: #ffffff;
-      --muted: #d0d0d0;
-    }
+<meta name="description" content="SS PHOTOGRAPHY - Wedding photography, client photo selection, online galleries and digital albums.">
 
-    * {
-      box-sizing: border-box;
-      scroll-behavior: smooth;
-    }
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+html{
+  scroll-behavior:smooth;
+}
+body{
+  font-family:Arial,Helvetica,sans-serif;
+  background:#fff;
+  color:#202124;
+}
+a{
+  text-decoration:none;
+  color:inherit;
+}
+button{
+  cursor:pointer;
+  font-family:inherit;
+}
 
-    body {
-      margin: 0;
-      background: var(--black);
-      color: var(--white);
-      font-family: Arial, sans-serif;
-      line-height: 1.6;
-    }
+/* HEADER */
+header{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid #eee;
+}
+.navbar{
+  max-width:1200px;
+  margin:auto;
+  padding:15px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.logo{
+  font-size:22px;
+  font-weight:900;
+  letter-spacing:1px;
+}
+.logo span{
+  color:#e83e70;
+}
+.nav-links{
+  display:flex;
+  gap:24px;
+  align-items:center;
+}
+.nav-links a{
+  font-size:14px;
+  font-weight:600;
+}
+.nav-links a:hover{
+  color:#e83e70;
+}
+.start-btn{
+  background:linear-gradient(135deg,#ec4777,#d92d61);
+  color:#fff;
+  padding:12px 22px;
+  border-radius:30px;
+  border:none;
+  font-weight:bold;
+}
+.menu-btn{
+  display:none;
+  border:none;
+  background:#fff;
+  font-size:27px;
+}
 
-    img {
-      max-width: 100%;
-    }
+/* HERO */
+.hero{
+  max-width:1200px;
+  margin:auto;
+  padding:65px 20px;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  align-items:center;
+  gap:40px;
+}
+.hero-text small{
+  color:#e83e70;
+  font-weight:bold;
+  letter-spacing:3px;
+}
+.hero-text h1{
+  font-size:54px;
+  line-height:1.1;
+  margin:20px 0;
+}
+.hero-text h1 span{
+  color:#e83e70;
+}
+.hero-text p{
+  color:#666;
+  font-size:17px;
+  line-height:1.8;
+  margin-bottom:25px;
+}
+.hero-buttons{
+  display:flex;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.secondary-btn{
+  padding:12px 22px;
+  border:1px solid #ddd;
+  border-radius:30px;
+  background:white;
+  font-weight:bold;
+}
+.hero-image{
+  border-radius:25px;
+  overflow:hidden;
+  min-height:360px;
+  background:#f5f1ef;
+}
+.hero-image img{
+  width:100%;
+  height:100%;
+  min-height:360px;
+  object-fit:cover;
+}
 
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
+/* FEATURES */
+.section{
+  padding:70px 20px;
+}
+.section-inner{
+  max-width:1200px;
+  margin:auto;
+}
+.section-title{
+  text-align:center;
+  margin-bottom:40px;
+}
+.section-title small{
+  color:#e83e70;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+.section-title h2{
+  font-size:36px;
+  margin:12px 0;
+}
+.section-title p{
+  color:#777;
+  line-height:1.7;
+}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+}
+.card{
+  padding:28px;
+  background:#fff;
+  border:1px solid #eee;
+  border-radius:20px;
+  box-shadow:0 8px 30px rgba(0,0,0,.04);
+  transition:.3s;
+}
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 12px 35px rgba(0,0,0,.08);
+}
+.card-icon{
+  font-size:35px;
+  margin-bottom:15px;
+}
+.card h3{
+  margin-bottom:12px;
+}
+.card p{
+  color:#777;
+  line-height:1.7;
+  font-size:14px;
+}
 
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 20;
-      padding: 14px 5%;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      flex-wrap: wrap;
-      border-bottom: 1px solid #4b3b14;
-      background: rgba(9, 9, 9, 0.97);
-    }
+/* PRODUCTS */
+.products{
+  background:#faf7f8;
+}
+.product-card{
+  overflow:hidden;
+  padding:0;
+}
+.product-card img{
+  width:100%;
+  height:220px;
+  object-fit:cover;
+}
+.product-content{
+  padding:22px;
+}
 
-    .logo {
-      color: var(--gold);
-      font-size: clamp(18px, 4vw, 24px);
-      font-weight: 900;
-      letter-spacing: 1px;
-    }
+/* PRICING */
+.price{
+  font-size:32px;
+  font-weight:bold;
+  color:#e83e70;
+  margin:15px 0;
+}
+.price-card ul{
+  list-style:none;
+  margin:20px 0;
+}
+.price-card li{
+  padding:9px 0;
+  color:#666;
+}
+.price-card li::before{
+  content:"✓ ";
+  color:#e83e70;
+  font-weight:bold;
+}
+.price-card button{
+  width:100%;
+}
 
-    nav {
-      display: flex;
-      gap: 15px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
+/* GALLERY CTA */
+.cta{
+  background:#191919;
+  color:white;
+  text-align:center;
+  border-radius:25px;
+  padding:55px 25px;
+}
+.cta h2{
+  font-size:34px;
+  margin-bottom:15px;
+}
+.cta p{
+  color:#ddd;
+  line-height:1.7;
+  margin-bottom:25px;
+}
 
-    nav a {
-      font-size: 14px;
-      transition: color 0.2s;
-    }
+/* REVIEW */
+.review{
+  background:#fff7f9;
+  text-align:center;
+}
+.review-box{
+  max-width:700px;
+  margin:auto;
+  background:white;
+  border-radius:20px;
+  padding:35px;
+  border:1px solid #eee;
+}
+.stars{
+  color:#f5ae28;
+  font-size:24px;
+  margin-bottom:15px;
+}
 
-    nav a:hover {
-      color: var(--gold);
-    }
+/* FOOTER */
+footer{
+  background:#171717;
+  color:#fff;
+  padding:40px 20px;
+}
+.footer-inner{
+  max-width:1200px;
+  margin:auto;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:space-between;
+  gap:25px;
+}
+footer p{
+  color:#aaa;
+  line-height:1.8;
+  margin-top:10px;
+}
+footer a{
+  color:#fff;
+}
+.copyright{
+  border-top:1px solid #333;
+  margin-top:30px;
+  padding-top:20px;
+  text-align:center;
+  color:#999;
+  font-size:13px;
+}
 
-    .hero {
-      min-height: 470px;
-      padding: 75px 6%;
-      display: grid;
-      place-items: center;
-      text-align: center;
-      background:
-        linear-gradient(180deg, #000b, #000d),
-        url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85")
-        center/cover no-repeat;
-    }
+/* MOBILE MENU */
+.mobile-menu{
+  display:none;
+  position:absolute;
+  top:75px;
+  left:12px;
+  right:12px;
+  background:white;
+  padding:15px;
+  border-radius:20px;
+  box-shadow:0 10px 40px rgba(0,0,0,.12);
+}
+.mobile-menu a{
+  display:block;
+  padding:15px;
+  font-size:17px;
+  font-weight:600;
+  border-bottom:1px solid #f1f1f1;
+}
+.mobile-menu a:last-child{
+  border-bottom:none;
+}
+.mobile-menu.open{
+  display:block;
+}
 
-    .hero-content {
-      width: 100%;
-      max-width: 850px;
-      margin: auto;
-    }
-
-    .hero h1 {
-      margin: 0;
-      color: var(--gold);
-      font-size: clamp(32px, 7vw, 62px);
-      line-height: 1.2;
-      text-shadow: 0 3px 12px #000;
-    }
-
-    /* Modern Luxury Photographer Name */
-    .modern-luxury {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      gap: 7px;
-      width: 100%;
-      margin: 23px auto;
-    }
-
-    .modern-label {
-      color: #fff;
-      font-family: Arial, sans-serif;
-      font-size: clamp(13px, 3.5vw, 18px);
-      font-weight: 700;
-      letter-spacing: 6px;
-      text-shadow: 0 2px 5px #000;
-    }
-
-    .modern-name {
-      color: var(--gold);
-      font-family: Georgia, "Times New Roman", serif;
-      font-size: clamp(30px, 7.5vw, 48px);
-      font-weight: 700;
-      letter-spacing: 1px;
-      line-height: 1.25;
-      overflow-wrap: anywhere;
-      text-shadow: 0 2px 5px #000, 0 0 12px #d4af3733;
-    }
-
-    .modern-tagline {
-      color: var(--gold-light);
-      font-size: clamp(9px, 2.5vw, 12px);
-      font-weight: 700;
-      letter-spacing: 2px;
-      text-shadow: 0 2px 4px #000;
-    }
-
-    .hero-description {
-      max-width: 650px;
-      margin: 18px auto 25px;
-      color: #f1f1f1;
-      font-size: clamp(15px, 3vw, 18px);
-    }
-
-    .btn {
-      display: inline-block;
-      background: var(--gold);
-      color: #111;
-      font-weight: 800;
-      padding: 12px 20px;
-      border: 1px solid var(--gold);
-      border-radius: 6px;
-      margin: 5px;
-      transition: 0.2s ease;
-    }
-
-    .btn:hover {
-      background: var(--gold-light);
-      transform: translateY(-2px);
-    }
-
-    .btn-outline {
-      background: transparent;
-      color: var(--gold-light);
-    }
-
-    section {
-      padding: 52px 6%;
-      scroll-margin-top: 85px;
-    }
-
-    h2 {
-      color: var(--gold);
-      text-align: center;
-      font-size: clamp(25px, 5vw, 34px);
-      margin: 0 0 28px;
-    }
-
-    .about {
-      max-width: 800px;
-      margin: auto;
-      text-align: center;
-      color: var(--muted);
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
-      gap: 18px;
-      max-width: 1200px;
-      margin: auto;
-    }
-
-    .card {
-      min-width: 0;
-      background: var(--card);
-      border: 1px solid #3e3215;
-      border-radius: 10px;
-      overflow: hidden;
-      transition: border-color 0.2s, transform 0.2s;
-    }
-
-    .card:hover {
-      border-color: var(--gold);
-      transform: translateY(-3px);
-    }
-
-    .card img {
-      width: 100%;
-      height: 210px;
-      object-fit: cover;
-      display: block;
-      background: #222;
-    }
-
-    .card h3 {
-      color: var(--gold);
-      margin: 14px 14px 5px;
-      font-size: 19px;
-    }
-
-    .card p {
-      margin: 0 14px 18px;
-      color: #ddd;
-    }
-
-    .gallery .card img {
-      height: 240px;
-    }
-
-    .contact {
-      text-align: center;
-      background: #121212;
-    }
-
-    .contact p {
-      color: var(--muted);
-    }
-
-    .contact a:not(.btn):hover {
-      color: var(--gold);
-    }
-
-    .account-links {
-      text-align: center;
-      padding: 20px 10px;
-      background: #111;
-      border-top: 1px solid #4b3b14;
-    }
-
-    .account-btn {
-      display: inline-block;
-      margin: 5px;
-      padding: 11px 18px;
-      border: 1px solid var(--gold);
-      border-radius: 6px;
-      font-size: 14px;
-      font-weight: 700;
-      transition: 0.2s;
-    }
-
-    .account-btn.primary {
-      background: var(--gold);
-      color: #111;
-    }
-
-    .account-btn.secondary {
-      color: var(--gold-light);
-      background: transparent;
-    }
-
-    .account-btn:hover {
-      background: var(--gold-light);
-      color: #111;
-    }
-
-    footer {
-      text-align: center;
-      padding: 20px 12px;
-      color: #bbb;
-      border-top: 1px solid #4b3b14;
-      font-size: 13px;
-    }
-
-    .whatsapp {
-      position: fixed;
-      right: 15px;
-      bottom: 15px;
-      z-index: 30;
-      background: #25d366;
-      color: #071b0e;
-      border-radius: 30px;
-      padding: 12px 16px;
-      font-weight: 800;
-      box-shadow: 0 3px 14px #0008;
-    }
-
-    .whatsapp:hover {
-      background: #58ed8b;
-    }
-
-    @media (max-width: 600px) {
-      header {
-        justify-content: center;
-        padding: 12px 4%;
-      }
-
-      .logo {
-        text-align: center;
-      }
-
-      nav {
-        justify-content: center;
-        gap: 10px 14px;
-      }
-
-      nav a {
-        font-size: 13px;
-      }
-
-      .hero {
-        min-height: 430px;
-        padding: 55px 5%;
-      }
-
-      .modern-label {
-        letter-spacing: 4px;
-      }
-
-      .modern-tagline {
-        letter-spacing: 1px;
-      }
-
-      section {
-        padding: 40px 5%;
-      }
-
-      .grid {
-        grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
-        gap: 12px;
-      }
-
-      .card img {
-        height: 155px;
-      }
-
-      .gallery .card img {
-        height: 170px;
-      }
-
-      .card h3 {
-        font-size: 16px;
-        margin: 11px 10px 5px;
-      }
-
-      .card p {
-        font-size: 13px;
-        margin: 0 10px 14px;
-      }
-
-      .whatsapp {
-        right: 10px;
-        bottom: 10px;
-        padding: 10px 14px;
-      }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after {
-        scroll-behavior: auto !important;
-        transition: none !important;
-      }
-    }
-  </style>
+/* RESPONSIVE */
+@media(max-width:850px){
+  .nav-links{
+    display:none;
+  }
+  .menu-btn{
+    display:block;
+  }
+  .hero{
+    grid-template-columns:1fr;
+    padding:40px 20px;
+  }
+  .hero-text h1{
+    font-size:42px;
+  }
+  .hero-image{
+    min-height:280px;
+  }
+  .hero-image img{
+    min-height:280px;
+  }
+  .cards{
+    grid-template-columns:1fr;
+  }
+  .section-title h2{
+    font-size:29px;
+  }
+}
+</style>
 </head>
 
 <body>
-  <header>
-    <a class="logo" href="#home">📸 SS PHOTOGRAPHY</a>
 
-    <nav aria-label="Main navigation">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#services">Services</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#contact">Contact</a>
+<!-- HEADER -->
+<header>
+  <div class="navbar">
+
+    <a href="#" class="logo">
+      SS <span>PHOTOGRAPHY</span>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#products">Products</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#blog">Blog</a>
+      <a href="#selection">Photo Selection</a>
+      <a href="#login">Login</a>
     </nav>
-  </header>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-content">
-        <h1>SS PHOTOGRAPHY</h1>
+    <button class="start-btn" onclick="goToSelection()">
+      Start Free →
+    </button>
 
-        <div class="modern-luxury">
-          <span class="modern-label">PHOTOGRAPHER</span>
-          <span class="modern-name">SUKHI@SIDHU</span>
-          <span class="modern-tagline">WEDDING · PORTRAIT · FILMS</span>
-        </div>
-
-        <p class="hero-description">
-          Capturing your beautiful moments forever — Wedding,
-          Pre-Wedding, Birthday and Event Photography.
-        </p>
-
-        <a class="btn" href="#services">Explore Services</a>
-        <a class="btn btn-outline" href="#contact">Contact Us</a>
-      </div>
-    </section>
-
-    <section id="about">
-      <h2>About Us</h2>
-      <div class="about">
-        <p>
-          Welcome to SS PHOTOGRAPHY. We capture your special moments
-          with creativity, care and professional photography services.
-          Every moment tells a story, and we help you keep it forever.
-        </p>
-      </div>
-    </section>
-
-    <section id="services">
-      <h2>Our Services</h2>
-
-      <div class="grid">
-        <article class="card">
-          <img
-            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80"
-            alt="Wedding photography"
-            loading="lazy">
-          <h3>Wedding Photography</h3>
-          <p>Beautiful memories from your special day.</p>
-        </article>
-
-        <article class="card">
-          <img
-            src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=700&q=80"
-            alt="Pre-wedding photography"
-            loading="lazy">
-          <h3>Pre-Wedding Shoot</h3>
-          <p>Creative photos celebrating your story.</p>
-        </article>
-
-        <article class="card">
-          <img
-            src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=700&q=80"
-            alt="Birthday celebration photography"
-            loading="lazy">
-          <h3>Birthday Photography</h3>
-          <p>Save every smile and celebration.</p>
-        </article>
-
-        <article class="card">
-          <img
-            src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=80"
-            alt="Event photography"
-            loading="lazy">
-          <h3>Event Photography</h3>
-          <p>Professional coverage for special events.</p>
-        </article>
-      </div>
-    </section>
-
-    <section id="gallery" class="gallery">
-      <h2>Photo Gallery</h2>
-
-      <div class="grid">
-        <div class="card">
-          <img
-            src="https://images.unsplash.com/photo-1532712938310-34cb3982ef74?auto=format&fit=crop&w=700&q=80"
-            alt="Wedding moments"
-            loading="lazy">
-        </div>
-
-        <div class="card">
-          <img
-            src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=80"
-            alt="Photography event"
-            loading="lazy">
-        </div>
-
-        <div class="card">
-          <img
-            src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80"
-            alt="Wedding celebration"
-            loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact">
-      <h2>Contact Us</h2>
-
-      <p>📍 Dakuluguda</p>
-
-      <p>
-        📞 <a href="tel:8144722094">8144722094</a>
-        /
-        <a href="tel:7609997113">7609997113</a>
-      </p>
-
-      <a
-        class="btn"
-        href="https://wa.me/918144722094?text=Hello%20SS%20PHOTOGRAPHY%2C%20I%20want%20to%20know%20about%20your%20services."
-        target="_blank"
-        rel="noopener noreferrer">
-        Chat on WhatsApp
-      </a>
-    </section>
-  </main>
-
-  <div class="account-links">
-    <a class="account-btn primary" href="./login.html">Login</a>
-    <a class="account-btn secondary" href="./login.html">Register / Sign Up</a>
-    <a class="account-btn primary" href="./admin.html">Admin Login</a>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu">
+      ☰
+    </button>
   </div>
 
-  <footer>
-    © <span id="year"></span> SS PHOTOGRAPHY. All rights reserved.
-  </footer>
+  <!-- MOBILE MENU -->
+  <nav class="mobile-menu" id="mobileMenu">
+    <a href="#features">Features</a>
+    <a href="#products">Products</a>
+    <a href="#pricing">Pricing</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#awards">Awards</a>
+    <a href="#blog">Blog</a>
+    <a href="#selection">🖼️ Photo Selection</a>
+    <a href="#login">Login</a>
+  </nav>
+</header>
 
-  <a
-    class="whatsapp"
-    href="https://wa.me/918144722094?text=Hello%20SS%20PHOTOGRAPHY"
-    target="_blank"
-    rel="noopener noreferrer"
-    aria-label="Contact SS Photography on WhatsApp">
-    WhatsApp
-  </a>
+<!-- HERO -->
+<section class="hero">
 
-  <script>
-    document.getElementById("year").textContent =
-      new Date().getFullYear();
-  </script>
+  <div class="hero-text">
+    <small>WELCOME TO SS PHOTOGRAPHY</small>
+
+    <h1>
+      Your Photos.<br>
+      Your Memories.<br>
+      <span>Your Story.</span>
+    </h1>
+
+    <p>
+      A beautiful platform for photographers and clients.
+      Share galleries, select favourite photos and create
+      unforgettable digital albums.
+    </p>
+
+    <div class="hero-buttons">
+      <button class="start-btn" onclick="goToSelection()">
+        Start Free →
+      </button>
+
+      <button class="secondary-btn" onclick="goToFeatures()">
+        Explore Features
+      </button>
+    </div>
+  </div>
+
+  <div class="hero-image">
+    <img
+      src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85"
+      alt="Wedding Photography">
+  </div>
+
+</section>
+
+<!-- FEATURES -->
+<section class="section" id="features">
+  <div class="section-inner">
+
+    <div class="section-title">
+      <small>OUR FEATURES</small>
+      <h2>Everything Photographers Need</h2>
+      <p>Manage photos, clients, selections and albums in one place.</p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card">
+        <div class="card-icon">📸</div>
+        <h3>Photo Selection</h3>
+        <p>Clients select their favourite images from their own online gallery.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔐</div>
+        <h3>Private Galleries</h3>
+        <p>Share private event galleries with clients using a gallery link or access code.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">❤️</div>
+        <h3>Favourite Photos</h3>
+        <p>Clients can mark photos as favourite and submit their final selection.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">📖</div>
+        <h3>Digital Albums</h3>
+        <p>Create beautiful online albums for wedding and special events.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">🔳</div>
+        <h3>QR Sharing</h3>
+        <p>Share event galleries with clients through QR codes.</p>
+      </div>
+
+      <div class="card">
+        <div class="card-icon">👨‍💻</div>
+        <h3>Admin Dashboard</h3>
+        <p>Manage events, galleries, client selections and photo collections.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="section products" id="products">
+  <div class="section-inner">
+
+    <div class="section-title">
+      <small>OUR PRODUCTS</small>
+      <h2>Photography Tools</h2>
+      <p>Discover our photography gallery and album tools.</p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=80" alt="Wedding Gallery">
+        <div class="product-content">
+          <h3>Client Gallery</h3>
+          <p>Private gallery for wedding and event clients.</p>
+        </div>
+      </div>
+
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Photo selection">
+        <div class="product-content">
+          <h3>Photo Selection</h3>
+          <p>Select and shortlist your favourite photographs.</p>
+        </div>
+      </div>
+
+      <div class="card product-card">
+        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Digital wedding album">
+        <div class="product-content">
+          <h3>Digital Album</h3>
+          <p>View beautiful albums online from any device.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section class="section" id="pricing">
+  <div class="section-inner">
+
+    <div class="section-title">
+      <small>PLANS</small>
+      <h2>Simple Pricing</h2>
+      <p>Pricing details can be customized when we launch the full system.</p>
+    </div>
+
+    <div class="cards">
+
+      <div class="card price-card">
+        <h3>Starter</h3>
+        <div class="price">Free</div>
+        <ul>
+          <li>Basic Gallery</li>
+          <li>Photo Viewing</li>
+          <li>Basic Selection Demo</li>
+        </ul>
+        <button class="start-btn" onclick="goToSelection()">Get Started</button>
+      </div>
+
+      <div class="card price-card">
+        <h3>Photography</h3>
+        <div class="price">Coming Soon</div>
+        <ul>
+          <li>Client Gallery</li>
+          <li>Favourite Photos</li>
+          <li>Event Management</li>
+        </ul>
+        <button class="secondary-btn" onclick="goToSelection()">Explore</button>
+      </div>
+
+      <div class="card price-card">
+        <h3>Professional</h3>
+        <div class="price">Coming Soon</div>
+        <ul>
+          <li>Private Galleries</li>
+          <li>Digital Albums</li>
+          <li>QR Sharing</li>
+        </ul>
+        <button class="secondary-btn" onclick="goToSelection()">Explore</button>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- PHOTO SELECTION CTA -->
+<section class="section" id="selection">
+  <div class="section-inner">
+
+    <div class="cta">
+      <h2>Choose Your Favourite Photos ❤️</h2>
+      <p>
+        Have a gallery from SS PHOTOGRAPHY?<br>
+        Open your private gallery and select your favourite photographs.
+      </p>
+
+      <button class="start-btn" onclick="alert('Client Photo Selection will be connected in the next step.')">
+        Photo Selection →
+      </button>
+    </div>
+
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section review" id="reviews">
+  <div class="section-inner">
+
+    <div class="section-title">
+      <small>CLIENT EXPERIENCE</small>
+      <h2>Reviews</h2>
+    </div>
+
+    <div class="review-box">
+      <div class="stars">★★★★★</div>
+      <h3>Beautiful Memories</h3>
+      <p style="color:#777;margin-top:12px;line-height:1.8;">
+        Client reviews will appear here after clients submit
+        their feedback about SS PHOTOGRAPHY.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- AWARDS -->
+<section class="section" id="awards">
+  <div class="section-inner">
+    <div class="section-title">
+      <small>ACHIEVEMENTS</small>
+      <h2>Our Awards</h2>
+      <p>Photography achievements and awards will be displayed here.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section class="section products" id="blog">
+  <div class="section-inner">
+    <div class="section-title">
+      <small>OUR BLOG</small>
+      <h2>Photography Stories</h2>
+      <p>Wedding photography, creative ideas and memorable stories.</p>
+    </div>
+  </div>
+</section>
+
+<!-- LOGIN -->
+<section class="section" id="login">
+  <div class="section-inner">
+    <div class="cta">
+      <h2>Welcome to SS PHOTOGRAPHY</h2>
+      <p>Photographer and client login system will be added next.</p>
+      <button class="start-btn" onclick="alert('Login system will be connected with Firebase.')">
+        Login →
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+
+    <div>
+      <h2>SS <span style="color:#e83e70">PHOTOGRAPHY</span></h2>
+      <p>Your Photos • Your Memories • Your Story</p>
+    </div>
+
+    <div>
+      <h3>Quick Links</h3>
+      <p><a href="#features">Features</a></p>
+      <p><a href="#products">Products</a></p>
+      <p><a href="#selection">Photo Selection</a></p>
+      <p><a href="#login">Login</a></p>
+    </div>
+
+  </div>
+
+  <div class="copyright">
+    © 2026 SS PHOTOGRAPHY. All Rights Reserved.
+  </div>
+</footer>
+
+<script>
+const menuBtn = document.getElementById("menuBtn");
+const mobileMenu = document.getElementById("mobileMenu");
+
+menuBtn.addEventListener("click",function(){
+  mobileMenu.classList.toggle("open");
+
+  if(mobileMenu.classList.contains("open")){
+    menuBtn.innerHTML="✕";
+  }else{
+    menuBtn.innerHTML="☰";
+  }
+});
+
+// Close menu after clicking a link
+mobileMenu.querySelectorAll("a").forEach(function(link){
+  link.addEventListener("click",function(){
+    mobileMenu.classList.remove("open");
+    menuBtn.innerHTML="☰";
+  });
+});
+
+function goToSelection(){
+  document.getElementById("selection").scrollIntoView({
+    behavior:"smooth"
+  });
+}
+
+function goToFeatures(){
+  document.getElementById("features").scrollIntoView({
+    behavior:"smooth"
+  });
+}
+</script>
+
 </body>
-            </html>
-            
+</html>
