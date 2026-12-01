@@ -4,156 +4,427 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#101014">
+<meta name="theme-color" content="#0b0b0b">
 
 <title>SS PHOTOGRAPHY | Capture Your Memories</title>
-<meta name="description" content="SS Photography - Wedding, Pre-Wedding, Birthday, Portrait and Event Photography.">
+<meta name="description" content="SS Photography - Premium wedding, pre-wedding, birthday and event photography. Capture your memories forever.">
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
 :root{
- --bg:#101014;--card:#1a191f;--gold:#d9b56d;
- --white:#fff;--muted:#b6b3bd;--border:#33313a
+  --gold:#d4af37;
+  --gold-light:#f8e7a0;
+  --black:#0b0b0b;
+  --dark:#151515;
+  --white:#ffffff;
+  --gray:#a5a5a5;
 }
+*{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;background:var(--bg);color:var(--white)}
-a{color:inherit;text-decoration:none}
-button{cursor:pointer;font-family:inherit}
-.container{width:min(1150px,92%);margin:auto}
-section{padding:75px 0}
-.section-title{text-align:center;margin-bottom:35px}
-.section-title h2{font-size:34px;margin-bottom:12px}
-.section-title p{color:var(--muted)}
-.gold{color:var(--gold)}
+body{
+  background:var(--black);
+  color:var(--white);
+  font-family:Arial,Helvetica,sans-serif;
+  overflow-x:hidden;
+}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+
 /* HEADER */
 header{
- position:sticky;top:0;z-index:1000;background:#101014ee;
- border-bottom:1px solid var(--border);backdrop-filter:blur(12px)
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(10,10,10,.95);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(212,175,55,.2);
 }
 .navbar{
- min-height:75px;display:flex;align-items:center;
- justify-content:space-between;gap:15px
+  max-width:1200px;
+  margin:auto;
+  padding:17px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
 }
-.logo{font-size:22px;font-weight:900;letter-spacing:2px}
+.logo{
+  font-size:22px;
+  font-weight:900;
+  letter-spacing:2px;
+}
 .logo span{color:var(--gold)}
-.nav-actions{display:flex;align-items:center;gap:12px}
-.btn{
- display:inline-block;border:0;border-radius:5px;
- padding:12px 18px;font-weight:bold
+.nav-links{
+  display:flex;
+  align-items:center;
+  gap:28px;
 }
-.btn-gold{background:var(--gold);color:#111}
-.btn-outline{border:1px solid var(--gold);color:var(--gold);background:transparent}
+.nav-links a{
+  font-size:13px;
+  color:#ddd;
+  transition:.3s;
+}
+.nav-links a:hover{color:var(--gold)}
+.nav-book{
+  border:1px solid var(--gold);
+  padding:11px 18px;
+  color:var(--gold)!important;
+}
 .menu-btn{
- display:flex;align-items:center;justify-content:center;
- width:46px;height:46px;border:1px solid var(--gold);
- border-radius:6px;background:transparent;color:var(--gold);
- font-size:26px
+  display:none;
+  background:none;
+  color:white;
+  border:none;
+  font-size:26px;
+  cursor:pointer;
 }
-/* MENU - BOTH MOBILE AND DESKTOP */
-.menu-panel{
- display:none;position:absolute;right:4%;top:72px;
- width:min(350px,92vw);background:#1b1920;
- border:1px solid var(--border);border-radius:12px;
- padding:12px;box-shadow:0 20px 45px #0008
-}
-.menu-panel.open{display:block}
-.menu-panel a{
- display:block;padding:14px;border-radius:6px;
- border-bottom:1px solid #302e36
-}
-.menu-panel a:hover{background:#292630;color:var(--gold)}
+
 /* HERO */
 .hero{
- min-height:570px;display:flex;align-items:center;
- background:linear-gradient(90deg,#101014f5,#10101488),
- url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=85')
- center/cover
+  min-height:88vh;
+  position:relative;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  padding:40px 20px;
+  background:
+  linear-gradient(to bottom,rgba(0,0,0,.35),rgba(0,0,0,.75)),
+  url('https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2000&q=85')
+  center/cover no-repeat;
 }
-.hero-content{max-width:720px;padding:70px 0}
-.hero h1{font-size:clamp(38px,6vw,70px);line-height:1.1;margin:20px 0}
-.hero p{color:#ddd;line-height:1.8;max-width:600px}
-.hero-buttons{display:flex;flex-wrap:wrap;gap:12px;margin-top:25px}
-.tag{color:var(--gold);letter-spacing:3px;font-size:13px}
-/* FEATURES */
-.features{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-.feature{background:var(--card);padding:25px;border:1px solid var(--border);border-radius:10px}
-.feature h3{margin:12px 0}
-.feature p{color:var(--muted);line-height:1.7}
-.feature-icon{font-size:30px}
+.hero-content{max-width:800px}
+.hero-tag{
+  color:var(--gold-light);
+  font-size:12px;
+  letter-spacing:5px;
+  margin-bottom:22px;
+}
+.hero h1{
+  font-family:Georgia,serif;
+  font-size:clamp(42px,8vw,88px);
+  font-weight:400;
+  line-height:1.08;
+}
+.hero h1 span{
+  color:var(--gold);
+  font-style:italic;
+}
+.hero p{
+  color:#ddd;
+  max-width:600px;
+  margin:22px auto;
+  font-size:15px;
+  line-height:1.8;
+}
+.hero-buttons{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:13px;
+  margin-top:30px;
+}
+.btn{
+  display:inline-block;
+  padding:15px 27px;
+  font-size:12px;
+  letter-spacing:1.5px;
+  transition:.3s;
+}
+.btn-gold{
+  background:var(--gold);
+  color:#111;
+  font-weight:bold;
+}
+.btn-gold:hover{background:#f1d56e}
+.btn-outline{
+  border:1px solid white;
+  color:white;
+}
+.btn-outline:hover{
+  border-color:var(--gold);
+  color:var(--gold);
+}
+
+/* INTRO */
+.intro{
+  padding:90px 20px 65px;
+  text-align:center;
+}
+.section-tag{
+  color:var(--gold);
+  font-size:11px;
+  letter-spacing:4px;
+  margin-bottom:16px;
+}
+.section-title{
+  font-family:Georgia,serif;
+  font-weight:400;
+  font-size:clamp(30px,5vw,48px);
+}
+.section-title span{color:var(--gold);font-style:italic}
+.intro p{
+  max-width:650px;
+  margin:20px auto 0;
+  color:var(--gray);
+  font-size:14px;
+  line-height:1.9;
+}
+
+/* SERVICES */
+.services{
+  max-width:1200px;
+  margin:auto;
+  padding:20px;
+}
+.service-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:18px;
+}
+.service-card{
+  position:relative;
+  height:320px;
+  overflow:hidden;
+  cursor:pointer;
+}
+.service-card img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .6s;
+}
+.service-card:hover img{transform:scale(1.08)}
+.service-card:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(transparent 30%,rgba(0,0,0,.8));
+}
+.service-text{
+  position:absolute;
+  bottom:23px;
+  left:20px;
+  z-index:2;
+}
+.service-text h3{
+  font-family:Georgia,serif;
+  font-size:23px;
+  font-weight:normal;
+}
+.service-text p{
+  font-size:11px;
+  color:var(--gold-light);
+  margin-top:8px;
+  letter-spacing:1px;
+}
+
 /* GALLERY */
-.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.gallery-item{position:relative;overflow:hidden;border-radius:10px;background:var(--card)}
+.gallery-section{
+  padding:90px 20px;
+  background:#111;
+}
+.gallery-inner{max-width:1200px;margin:auto}
+.gallery-head{text-align:center;margin-bottom:35px}
+.filters{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:10px;
+  margin:30px 0;
+}
+.filter-btn{
+  background:none;
+  border:1px solid #444;
+  color:#aaa;
+  padding:10px 17px;
+  cursor:pointer;
+  font-size:12px;
+  transition:.3s;
+}
+.filter-btn.active,.filter-btn:hover{
+  border-color:var(--gold);
+  color:var(--gold);
+}
+.gallery-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+}
+.gallery-item{
+  height:330px;
+  overflow:hidden;
+  cursor:pointer;
+}
 .gallery-item img{
- width:100%;height:260px;object-fit:cover;display:block;
- transition:transform .4s
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:.5s;
 }
-.gallery-item:hover img{transform:scale(1.05)}
-.gallery-item p{padding:12px}
-.gallery-item label{display:flex;gap:8px;padding:12px;align-items:center}
-.gallery-item input{accent-color:var(--gold);width:18px;height:18px}
-.selection-bar{
- margin-top:20px;padding:20px;background:var(--card);
- border:1px solid var(--border);border-radius:10px;
- display:flex;justify-content:space-between;gap:15px;align-items:center;flex-wrap:wrap
+.gallery-item:hover img{transform:scale(1.06)}
+.gallery-item.hide{display:none}
+
+/* ABOUT */
+.about{
+  padding:90px 20px;
+  max-width:1100px;
+  margin:auto;
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:50px;
+  align-items:center;
 }
-/* PRICING */
-.pricing{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.price-card{background:var(--card);border:1px solid var(--border);padding:25px;border-radius:10px}
-.price-card h3{margin-bottom:12px}
-.price{font-size:26px;color:var(--gold);margin:15px 0}
-.price-card p{color:var(--muted);line-height:1.7}
-/* REVIEWS */
-.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.review{background:var(--card);padding:22px;border-radius:10px;border:1px solid var(--border)}
-.stars{color:var(--gold);margin-bottom:10px}
-.review p{color:var(--muted);line-height:1.7}
-/* LOGIN / ADMIN */
-.login-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-.login-card{background:var(--card);border:1px solid var(--border);padding:25px;border-radius:10px}
-.login-card p{color:var(--muted);margin:12px 0;line-height:1.6}
-input,textarea,select{
- width:100%;padding:13px;margin:8px 0;
- background:#111;color:white;border:1px solid var(--border);
- border-radius:6px
+.about-image img{
+  height:480px;
+  width:100%;
+  object-fit:cover;
 }
-textarea{resize:vertical}
-.notice{font-size:13px;color:var(--muted);margin-top:12px}
-/* BLOG */
-.blog-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.blog-card{background:var(--card);border-radius:10px;overflow:hidden;border:1px solid var(--border)}
-.blog-card img{width:100%;height:200px;object-fit:cover}
-.blog-card div{padding:18px}
-.blog-card p{color:var(--muted);line-height:1.6;margin-top:10px}
-/* QR */
-.qr-area{text-align:center;background:var(--card);padding:25px;border-radius:10px}
-.qr-area img{max-width:220px;background:white;padding:10px;border-radius:10px;margin:15px auto}
+.about-content p{
+  color:#aaa;
+  font-size:14px;
+  line-height:1.9;
+  margin:20px 0;
+}
+.about-list{
+  list-style:none;
+  margin:25px 0;
+}
+.about-list li{
+  padding:12px 0;
+  border-bottom:1px solid #292929;
+  font-size:13px;
+}
+.about-list li span{color:var(--gold);margin-right:10px}
+
+/* BOOKING */
+.booking{
+  padding:80px 20px;
+  text-align:center;
+  background:
+  linear-gradient(rgba(0,0,0,.8),rgba(0,0,0,.85)),
+  url('https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1800&q=80')
+  center/cover;
+}
+.booking p{
+  max-width:580px;
+  margin:20px auto;
+  color:#bbb;
+  line-height:1.8;
+  font-size:14px;
+}
+
 /* FOOTER */
-footer{padding:35px 0;border-top:1px solid var(--border);color:var(--muted)}
-.footer-content{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-footer p{line-height:1.8}
-.hidden{display:none!important}
-#uploadPreview{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:15px}
-#uploadPreview img{width:100%;height:150px;object-fit:cover;border-radius:8px}
-@media(max-width:850px){
- .features,.reviews{grid-template-columns:repeat(2,1fr)}
- .gallery,.blog-grid{grid-template-columns:repeat(2,1fr)}
- .pricing{grid-template-columns:repeat(2,1fr)}
- .hero{min-height:500px}
+footer{
+  padding:40px 20px;
+  text-align:center;
+  border-top:1px solid #252525;
 }
-@media(max-width:550px){
- .logo{font-size:18px;letter-spacing:1px}
- .navbar{min-height:65px}
- .menu-btn{width:42px;height:42px}
- .hero{min-height:480px}
- section{padding:55px 0}
- .section-title h2{font-size:27px}
- .features,.gallery,.pricing,.reviews,.blog-grid,.login-grid{
-  grid-template-columns:1fr
- }
- .gallery-item img{height:230px}
- .hero h1{font-size:42px}
- .hero-buttons .btn{width:100%;text-align:center}
- .selection-bar{align-items:stretch}
- #uploadPreview{grid-template-columns:repeat(2,1fr)}
+.footer-logo{
+  font-size:21px;
+  font-weight:bold;
+  letter-spacing:2px;
+}
+.footer-logo span{color:var(--gold)}
+footer p{
+  color:#888;
+  font-size:12px;
+  margin-top:15px;
+}
+.footer-links{
+  display:flex;
+  justify-content:center;
+  flex-wrap:wrap;
+  gap:20px;
+  margin:25px 0;
+  font-size:12px;
+  color:#aaa;
+}
+
+/* FLOATING WHATSAPP */
+.whatsapp{
+  position:fixed;
+  right:18px;
+  bottom:20px;
+  z-index:200;
+  background:#25d366;
+  color:white;
+  width:55px;
+  height:55px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  font-size:26px;
+  box-shadow:0 4px 20px #0007;
+}
+
+/* LIGHTBOX */
+.lightbox{
+  display:none;
+  position:fixed;
+  inset:0;
+  z-index:500;
+  background:rgba(0,0,0,.95);
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.lightbox.show{display:flex}
+.lightbox img{
+  max-width:95%;
+  max-height:85vh;
+  object-fit:contain;
+}
+.lightbox-close{
+  position:absolute;
+  right:20px;
+  top:20px;
+  color:white;
+  font-size:35px;
+  background:none;
+  border:none;
+  cursor:pointer;
+}
+
+/* MOBILE */
+@media(max-width:850px){
+  .service-grid{grid-template-columns:repeat(2,1fr)}
+  .service-card{height:280px}
+  .about{gap:25px}
+  .about-image img{height:400px}
+}
+@media(max-width:600px){
+  .navbar{padding:15px}
+  .menu-btn{display:block}
+  .nav-links{
+    display:none;
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    background:#111;
+    flex-direction:column;
+    align-items:stretch;
+    gap:0;
+    padding:10px 20px 20px;
+    border-bottom:1px solid #333;
+  }
+  .nav-links.open{display:flex}
+  .nav-links a{padding:15px 5px;border-bottom:1px solid #222}
+  .nav-book{text-align:center;margin-top:10px}
+  .hero{min-height:75vh}
+  .hero h1{font-size:48px}
+  .hero-tag{letter-spacing:3px;font-size:10px}
+  .hero p{font-size:13px}
+  .intro{padding:65px 20px 40px}
+  .service-card{height:230px}
+  .service-text{left:12px;bottom:15px}
+  .service-text h3{font-size:19px}
+  .gallery-section{padding:65px 15px}
+  .gallery-grid{grid-template-columns:repeat(2,1fr);gap:9px}
+  .gallery-item{height:220px}
+  .about{grid-template-columns:1fr;padding:65px 20px}
+  .about-image img{height:350px}
+  .booking{padding:65px 20px}
 }
 </style>
 </head>
@@ -161,428 +432,234 @@ footer p{line-height:1.8}
 <body>
 
 <header>
- <div class="container navbar">
-  <a href="#home" class="logo">SS <span>PHOTOGRAPHY</span></a>
+  <nav class="navbar">
+    <a href="#home" class="logo">SS <span>PHOTOGRAPHY</span></a>
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
 
-  <div class="nav-actions">
-   <a href="#booking" class="btn btn-gold">Book Now</a>
-   <button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
-  </div>
-
-  <nav class="menu-panel" id="menuPanel">
-   <a href="#home">🏠 Home</a>
-   <a href="#about">ℹ️ About Us</a>
-   <a href="#services">📸 Services</a>
-   <a href="#gallery">🖼️ Gallery</a>
-   <a href="#selection">❤️ Photo Selection</a>
-   <a href="#booking">📅 Booking</a>
-   <a href="#pricing">💰 Pricing</a>
-   <a href="#reviews">⭐ Reviews</a>
-   <a href="#awards">🏆 Awards</a>
-   <a href="#blog">📰 Blog</a>
-   <a href="#client">👤 Client Login</a>
-   <a href="#admin">🔐 Admin Login</a>
-   <a href="#contact">📞 Contact</a>
+    <div class="nav-links" id="navLinks">
+      <a href="#home">HOME</a>
+      <a href="#services">SERVICES</a>
+      <a href="#gallery">GALLERY</a>
+      <a href="#about">ABOUT</a>
+      <a href="#booking" class="nav-book">BOOK NOW</a>
+    </div>
   </nav>
- </div>
 </header>
 
-<!-- HOME -->
+<!-- HERO -->
 <section class="hero" id="home">
- <div class="container hero-content">
-  <span class="tag">CAPTURE • CREATE • PRESERVE</span>
-  <h1>Every Moment<br><span class="gold">Tells a Story.</span></h1>
-  <p>
-   We capture your beautiful moments and turn them into memories
-   you can cherish forever. Wedding, events, portraits and more.
-  </p>
-  <div class="hero-buttons">
-   <a href="#gallery" class="btn btn-gold">Explore Gallery</a>
-   <a href="#booking" class="btn btn-outline">Book Your Event</a>
+  <div class="hero-content">
+    <div class="hero-tag">WELCOME TO SS PHOTOGRAPHY</div>
+    <h1>Capturing<br><span>Forever</span></h1>
+    <p>
+      Every picture tells a story. We capture your precious moments
+      and turn them into timeless memories that you can cherish forever.
+    </p>
+    <div class="hero-buttons">
+      <a href="#gallery" class="btn btn-gold">EXPLORE GALLERY</a>
+      <a href="#booking" class="btn btn-outline">BOOK YOUR EVENT</a>
+    </div>
   </div>
- </div>
 </section>
 
-<!-- ABOUT -->
-<section id="about">
- <div class="container">
-  <div class="section-title">
-   <h2>About <span class="gold">SS Photography</span></h2>
-   <p>Photography that tells your story beautifully.</p>
-  </div>
-  <div class="features">
-   <div class="feature">
-    <div class="feature-icon">📷</div>
-    <h3>Our Photography</h3>
-    <p>Beautiful photography for weddings, celebrations and special occasions.</p>
-   </div>
-   <div class="feature">
-    <div class="feature-icon">✨</div>
-    <h3>Creative Memories</h3>
-    <p>Creative ideas and thoughtful editing for your memorable moments.</p>
-   </div>
-   <div class="feature">
-    <div class="feature-icon">🤝</div>
-    <h3>Client Experience</h3>
-    <p>Simple photo sharing and client photo selection experience.</p>
-   </div>
-  </div>
- </div>
+<!-- INTRO -->
+<section class="intro">
+  <div class="section-tag">OUR WORLD OF PHOTOGRAPHY</div>
+  <h2 class="section-title">Moments That <span>Last Forever</span></h2>
+  <p>
+    From beautiful wedding moments to joyful celebrations, we believe
+    every moment deserves to be captured with creativity, passion and love.
+  </p>
 </section>
 
 <!-- SERVICES -->
-<section id="services">
- <div class="container">
-  <div class="section-title">
-   <h2>Our <span class="gold">Services</span></h2>
-   <p>Choose photography services for your special occasion.</p>
+<section class="services" id="services">
+  <div class="service-grid">
+
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Wedding photography">
+      <div class="service-text">
+        <h3>Wedding</h3>
+        <p>LOVE • EMOTIONS • MEMORIES</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=80" alt="Pre wedding">
+      <div class="service-text">
+        <h3>Pre-Wedding</h3>
+        <p>ROMANCE • STORY • MAGIC</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=800&q=80" alt="Birthday photography">
+      <div class="service-text">
+        <h3>Birthday</h3>
+        <p>HAPPINESS • CELEBRATION</p>
+      </div>
+    </div>
+
+    <div class="service-card">
+      <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=800&q=80" alt="Engagement photography">
+      <div class="service-text">
+        <h3>Engagement</h3>
+        <p>THE BEGINNING OF FOREVER</p>
+      </div>
+    </div>
+
   </div>
-  <div class="features">
-   <div class="feature"><div class="feature-icon">💍</div><h3>Wedding</h3><p>Wedding photography and memorable moments.</p></div>
-   <div class="feature"><div class="feature-icon">💕</div><h3>Pre-Wedding</h3><p>Creative pre-wedding photography.</p></div>
-   <div class="feature"><div class="feature-icon">🎂</div><h3>Birthday & Events</h3><p>Birthday and special event coverage.</p></div>
-   <div class="feature"><div class="feature-icon">👤</div><h3>Portrait</h3><p>Individual and family portraits.</p></div>
-   <div class="feature"><div class="feature-icon">🎥</div><h3>Photo & Video</h3><p>Photography and video coverage.</p></div>
-   <div class="feature"><div class="feature-icon">🪪</div><h3>Passport & ID</h3><p>Passport-size and ID photographs.</p></div>
-  </div>
- </div>
 </section>
 
 <!-- GALLERY -->
-<section id="gallery">
- <div class="container">
-  <div class="section-title">
-   <h2>Our <span class="gold">Gallery</span></h2>
-   <p>Some beautiful moments captured by SS Photography.</p>
+<section class="gallery-section" id="gallery">
+  <div class="gallery-inner">
+    <div class="gallery-head">
+      <div class="section-tag">OUR PORTFOLIO</div>
+      <h2 class="section-title">Beautiful <span>Memories</span></h2>
+    </div>
+
+    <div class="filters">
+      <button class="filter-btn active" onclick="filterGallery('all',this)">ALL</button>
+      <button class="filter-btn" onclick="filterGallery('wedding',this)">WEDDING</button>
+      <button class="filter-btn" onclick="filterGallery('portrait',this)">PORTRAIT</button>
+      <button class="filter-btn" onclick="filterGallery('celebration',this)">CELEBRATION</button>
+    </div>
+
+    <div class="gallery-grid">
+
+      <div class="gallery-item" data-category="wedding" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85" alt="Wedding moments">
+      </div>
+
+      <div class="gallery-item" data-category="portrait" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85" alt="Portrait">
+      </div>
+
+      <div class="gallery-item" data-category="celebration" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=85" alt="Celebration">
+      </div>
+
+      <div class="gallery-item" data-category="wedding" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=85" alt="Wedding photography">
+      </div>
+
+      <div class="gallery-item" data-category="portrait" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&fit=crop&w=900&q=85" alt="Portrait photography">
+      </div>
+
+      <div class="gallery-item" data-category="celebration" onclick="openLightbox(this)">
+        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=85" alt="Event photography">
+      </div>
+
+    </div>
   </div>
-  <div class="gallery">
-   <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Wedding"><p>Wedding Moments</p></div>
-   <div class="gallery-item"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=80" alt="Wedding Couple"><p>Wedding Couple</p></div>
-   <div class="gallery-item"><img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Celebration"><p>Celebration</p></div>
-   <div class="gallery-item"><img src="https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=800&q=80" alt="Event"><p>Events</p></div>
-   <div class="gallery-item"><img src="https://images.unsplash.com/photo-1532712938310-7b9c7b6e0a8d?auto=format&fit=crop&w=800&q=80" alt="Portrait"><p>Portrait</p></div>
-   <div class="gallery-item"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=800&q=80" alt="Wedding decoration"><p>Special Moments</p></div>
-  </div>
- </div>
 </section>
 
-<!-- PHOTO SELECTION DEMO -->
-<section id="selection">
- <div class="container">
-  <div class="section-title">
-   <h2>Client <span class="gold">Photo Selection</span></h2>
-   <p>Select your favorite sample photos below.</p>
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-image">
+    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=85" alt="Professional camera">
   </div>
-  <div class="gallery" id="selectGallery">
-   <div class="gallery-item">
-    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Photo 1">
-    <label><input type="checkbox" value="Photo 1"> Select Photo 1</label>
-   </div>
-   <div class="gallery-item">
-    <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=80" alt="Photo 2">
-    <label><input type="checkbox" value="Photo 2"> Select Photo 2</label>
-   </div>
-   <div class="gallery-item">
-    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Photo 3">
-    <label><input type="checkbox" value="Photo 3"> Select Photo 3</label>
-   </div>
-  </div>
-  <div class="selection-bar">
-   <div><strong>Selected:</strong> <span id="selectedCount">0</span> photos</div>
-   <button class="btn btn-gold" onclick="submitSelection()">Submit Selection</button>
-  </div>
-  <div id="selectionResult" class="feature hidden" style="margin-top:20px"></div>
- </div>
-</section>
 
-<!-- PRICING -->
-<section id="pricing">
- <div class="container">
-  <div class="section-title">
-   <h2>Our <span class="gold">Packages</span></h2>
-   <p>Starting prices. Final pricing depends on event requirements.</p>
+  <div class="about-content">
+    <div class="section-tag">ABOUT OUR STUDIO</div>
+    <h2 class="section-title">We Capture <span>Emotions</span></h2>
+    <p>
+      SS Photography is all about preserving life's most beautiful moments.
+      Our passion is to tell stories through photographs, capturing
+      natural emotions, genuine smiles and unforgettable memories.
+    </p>
+
+    <ul class="about-list">
+      <li><span>✦</span> Wedding & Pre-Wedding Photography</li>
+      <li><span>✦</span> Birthday & Event Photography</li>
+      <li><span>✦</span> Cinematic Video & Films</li>
+      <li><span>✦</span> Professional Editing</li>
+    </ul>
+
+    <a href="#booking" class="btn btn-gold">CONTACT OUR STUDIO</a>
   </div>
-  <div class="pricing">
-   <div class="price-card"><h3>Wedding</h3><div class="price">₹15,000+</div><p>Wedding photography package.</p></div>
-   <div class="price-card"><h3>Pre-Wedding</h3><div class="price">₹5,000+</div><p>Pre-wedding photo session.</p></div>
-   <div class="price-card"><h3>Birthday & Events</h3><div class="price">₹3,000+</div><p>Birthday and event photography.</p></div>
-   <div class="price-card"><h3>Portrait</h3><div class="price">₹1,000+</div><p>Portrait photography session.</p></div>
-   <div class="price-card"><h3>Photo & Video</h3><div class="price">₹8,000+</div><p>Photo and video coverage.</p></div>
-   <div class="price-card"><h3>Passport / ID</h3><div class="price">₹100+</div><p>Passport and ID photo service.</p></div>
-  </div>
- </div>
 </section>
 
 <!-- BOOKING -->
-<section id="booking">
- <div class="container">
-  <div class="section-title">
-   <h2>Event <span class="gold">Booking</span></h2>
-   <p>Send us your event details.</p>
-  </div>
-  <div class="login-card">
-   <form id="bookingForm">
-    <input id="bookingName" placeholder="Your Name" required>
-    <input id="bookingPhone" type="tel" placeholder="Phone Number" required>
-    <select id="bookingType" required>
-     <option value="">Select Event</option>
-     <option>Wedding</option><option>Pre-Wedding</option>
-     <option>Birthday</option><option>Event</option>
-     <option>Portrait</option><option>Photo & Video</option>
-     <option>Passport / ID</option>
-    </select>
-    <input id="bookingDate" type="date" required>
-    <input id="bookingLocation" placeholder="Event Location" required>
-    <textarea id="bookingDetails" rows="4" placeholder="Additional details"></textarea>
-    <button class="btn btn-gold" type="submit">Send Booking on WhatsApp</button>
-   </form>
-   <p class="notice">Booking request will open WhatsApp. Booking is not confirmed until SS Photography confirms it.</p>
-  </div>
- </div>
+<section class="booking" id="booking">
+  <div class="section-tag">LET'S CREATE SOMETHING BEAUTIFUL</div>
+  <h2 class="section-title">Your Story, <span>Our Lens</span></h2>
+  <p>
+    Have an upcoming wedding, birthday or special event?
+    Let's make your memories unforgettable. Contact us to check availability.
+  </p>
+  <a href="https://wa.me/91YOURNUMBER" class="btn btn-gold" target="_blank">
+    BOOK YOUR PHOTOGRAPHER
+  </a>
 </section>
 
-<!-- CLIENT LOGIN -->
-<section id="client">
- <div class="container">
-  <div class="section-title">
-   <h2>Client <span class="gold">Portal</span></h2>
-   <p>Private galleries and client photo selection.</p>
-  </div>
-  <div class="login-card">
-   <h3>Client Login</h3>
-   <p>Client login and private galleries will be connected to Firebase in the next setup step.</p>
-   <input type="email" placeholder="Client Email">
-   <input type="password" placeholder="Password">
-   <button class="btn btn-outline" onclick="alert('Client login is not connected yet. Firebase setup is required.')">Client Login</button>
-   <p class="notice">This is currently a design preview only. Do not enter real passwords.</p>
-  </div>
- </div>
-</section>
-
-<!-- ADMIN -->
-<section id="admin">
- <div class="container">
-  <div class="section-title">
-   <h2>Admin <span class="gold">Dashboard</span></h2>
-   <p>Admin functions will be connected after Firebase setup.</p>
-  </div>
-  <div class="login-card">
-   <h3>Admin Login</h3>
-   <p>Admin can eventually manage events, photos, client galleries, selections and QR links.</p>
-   <input type="email" placeholder="Admin Email">
-   <input type="password" placeholder="Password">
-   <button class="btn btn-gold" onclick="alert('Admin login is not connected yet. Firebase Authentication is required.')">Admin Login</button>
-   <p class="notice">Demo only — login is not active or secure until backend setup.</p>
-  </div>
- </div>
-</section>
-
-<!-- UPLOAD DEMO -->
-<section id="upload">
- <div class="container">
-  <div class="section-title">
-   <h2>Photo <span class="gold">Upload Preview</span></h2>
-   <p>Preview images on this device. They are not uploaded to a server.</p>
-  </div>
-  <div class="login-card">
-   <label for="photoUpload">Choose photos:</label>
-   <input type="file" id="photoUpload" accept="image/*" multiple>
-   <div id="uploadPreview"></div>
-   <p class="notice">This is a local preview. Real photo upload needs cloud storage configuration.</p>
-  </div>
- </div>
-</section>
-
-<!-- QR SHARE -->
-<section id="share">
- <div class="container">
-  <div class="section-title">
-   <h2>Gallery <span class="gold">QR & Share</span></h2>
-   <p>Generate a QR code for the current website link.</p>
-  </div>
-  <div class="qr-area">
-   <button class="btn btn-gold" onclick="generateQR()">Generate Website QR</button>
-   <div id="qrResult"></div>
-   <p class="notice">QR code points to this website address. Private client gallery QR needs a separate gallery link.</p>
-  </div>
- </div>
-</section>
-
-<!-- REVIEWS -->
-<section id="reviews">
- <div class="container">
-  <div class="section-title">
-   <h2>Client <span class="gold">Reviews</span></h2>
-   <p>Feedback from our clients.</p>
-  </div>
-  <div class="reviews">
-   <div class="review"><div class="stars">★★★★★</div><p>Beautiful memories and wonderful photography.</p><h4 style="margin-top:15px">Client Review</h4></div>
-   <div class="review"><div class="stars">★★★★★</div><p>Great moments captured with care.</p><h4 style="margin-top:15px">Client Review</h4></div>
-   <div class="review"><div class="stars">★★★★★</div><p>Thank you for capturing our special day.</p><h4 style="margin-top:15px">Client Review</h4></div>
-  </div>
- </div>
-</section>
-
-<!-- AWARDS -->
-<section id="awards">
- <div class="container">
-  <div class="section-title">
-   <h2>Our <span class="gold">Awards</span></h2>
-   <p>Achievements and recognition.</p>
-  </div>
-  <div class="feature" style="text-align:center">
-   <div class="feature-icon">🏆</div>
-   <h3>Achievements Coming Soon</h3>
-   <p>Add your real awards and achievements here when available.</p>
-  </div>
- </div>
-</section>
-
-<!-- BLOG -->
-<section id="blog">
- <div class="container">
-  <div class="section-title">
-   <h2>Photography <span class="gold">Blog</span></h2>
-   <p>Photography ideas and helpful tips.</p>
-  </div>
-  <div class="blog-grid">
-   <div class="blog-card">
-    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80" alt="Wedding tips">
-    <div><h3>Wedding Photography</h3><p>Ideas for capturing beautiful wedding memories.</p></div>
-   </div>
-   <div class="blog-card">
-    <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=800&q=80" alt="Couple">
-    <div><h3>Pre-Wedding Ideas</h3><p>Creative ideas for your pre-wedding photoshoot.</p></div>
-   </div>
-   <div class="blog-card">
-    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=800&q=80" alt="Event">
-    <div><h3>Event Photography</h3><p>How to preserve your special event memories.</p></div>
-   </div>
-  </div>
- </div>
-</section>
-
-<!-- CONTACT -->
-<section id="contact">
- <div class="container">
-  <div class="section-title">
-   <h2>Contact <span class="gold">Us</span></h2>
-   <p>Contact SS Photography for bookings and enquiries.</p>
-  </div>
-  <div class="features">
-   <div class="feature"><h3>📞 Phone</h3><p>Update your contact number here.</p></div>
-   <div class="feature"><h3>📍 Location</h3><p>Dakuluguda, Odisha, India</p></div>
-   <div class="feature"><h3>💬 WhatsApp</h3><p>Send your booking enquiry through WhatsApp.</p><a href="#booking" class="btn btn-outline" style="margin-top:15px">Book Now</a></div>
-  </div>
- </div>
-</section>
-
+<!-- FOOTER -->
 <footer>
- <div class="container footer-content">
-  <div><h3 class="logo">SS <span>PHOTOGRAPHY</span></h3><p>Capture your memories forever.</p></div>
-  <div><p>© <span id="year"></span> SS Photography</p><p>All rights reserved.</p></div>
- </div>
+  <div class="footer-logo">SS <span>PHOTOGRAPHY</span></div>
+
+  <div class="footer-links">
+    <a href="#home">Home</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+  </div>
+
+  <p>Capturing moments • Creating memories • Telling stories</p>
+  <p>© 2026 SS PHOTOGRAPHY. All Rights Reserved.</p>
 </footer>
 
+<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/91YOURNUMBER" target="_blank" aria-label="WhatsApp">
+  ☎
+</a>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" onclick="closeLightbox()">
+  <button class="lightbox-close" onclick="closeLightbox()">×</button>
+  <img id="lightboxImage" src="" alt="Full screen photo">
+</div>
+
 <script>
-/* MENU */
-const menuBtn=document.getElementById("menuBtn");
-const menuPanel=document.getElementById("menuPanel");
-
-menuBtn.addEventListener("click",()=>{
- menuPanel.classList.toggle("open");
- menuBtn.textContent=menuPanel.classList.contains("open")?"✕":"☰";
-});
-
-menuPanel.querySelectorAll("a").forEach(link=>{
- link.addEventListener("click",()=>{
-  menuPanel.classList.remove("open");
-  menuBtn.textContent="☰";
- });
-});
-
-document.addEventListener("click",e=>{
- if(!menuPanel.contains(e.target)&&!menuBtn.contains(e.target)){
-  menuPanel.classList.remove("open");
-  menuBtn.textContent="☰";
- }
-});
-
-/* PHOTO SELECTION DEMO */
-const checks=document.querySelectorAll("#selectGallery input[type=checkbox]");
-const count=document.getElementById("selectedCount");
-
-checks.forEach(c=>c.addEventListener("change",()=>{
- count.textContent=[...checks].filter(x=>x.checked).length;
-}));
-
-function submitSelection(){
- const selected=[...checks].filter(x=>x.checked).map(x=>x.value);
- const result=document.getElementById("selectionResult");
- result.classList.remove("hidden");
-
- if(selected.length===0){
-  result.innerHTML="<h3>Please select at least one photo.</h3>";
-  return;
- }
- result.innerHTML="<h3>Selected Photos</h3><p style='margin-top:10px'>"+selected.join(", ")+"</p><p class='notice'>Demo selection only. It is not saved to an admin account yet.</p>";
+function toggleMenu(){
+  document.getElementById("navLinks").classList.toggle("open");
 }
 
-/* BOOKING WHATSAPP */
-document.getElementById("bookingForm").addEventListener("submit",function(e){
- e.preventDefault();
- const name=document.getElementById("bookingName").value;
- const phone=document.getElementById("bookingPhone").value;
- const event=document.getElementById("bookingType").value;
- const date=document.getElementById("bookingDate").value;
- const location=document.getElementById("bookingLocation").value;
- const details=document.getElementById("bookingDetails").value;
-
- // Replace 91XXXXXXXXXX with your WhatsApp number
- const whatsappNumber="91XXXXXXXXXX";
- const message=
- "SS PHOTOGRAPHY BOOKING REQUEST%0A"+
- "Name: "+encodeURIComponent(name)+"%0A"+
- "Phone: "+encodeURIComponent(phone)+"%0A"+
- "Event: "+encodeURIComponent(event)+"%0A"+
- "Date: "+encodeURIComponent(date)+"%0A"+
- "Location: "+encodeURIComponent(location)+"%0A"+
- "Details: "+encodeURIComponent(details);
-
- if(whatsappNumber==="91XXXXXXXXXX"){
-  alert("First update the WhatsApp number in the code.");
-  return;
- }
- window.open("https://wa.me/"+whatsappNumber+"?text="+message,"_blank");
+document.querySelectorAll("#navLinks a").forEach(link=>{
+  link.addEventListener("click",()=>{
+    document.getElementById("navLinks").classList.remove("open");
+  });
 });
 
-/* UPLOAD PREVIEW ONLY */
-document.getElementById("photoUpload").addEventListener("change",function(){
- const preview=document.getElementById("uploadPreview");
- preview.innerHTML="";
- [...this.files].forEach(file=>{
-  const reader=new FileReader();
-  reader.onload=e=>{
-   const img=document.createElement("img");
-   img.src=e.target.result;
-   img.alt=file.name;
-   preview.appendChild(img);
-  };
-  reader.readAsDataURL(file);
- });
-});
+function filterGallery(category,button){
+  document.querySelectorAll(".filter-btn").forEach(btn=>{
+    btn.classList.remove("active");
+  });
+  button.classList.add("active");
 
-/* QR GENERATOR */
-function generateQR(){
- const url=window.location.href;
- const qr=document.getElementById("qrResult");
- qr.innerHTML=
- '<img alt="Website QR Code" src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&data='+encodeURIComponent(url)+'">'+
- '<p><a href="'+url+'" target="_blank">'+url+'</a></p>';
+  document.querySelectorAll(".gallery-item").forEach(item=>{
+    if(category==="all" || item.dataset.category===category){
+      item.classList.remove("hide");
+    }else{
+      item.classList.add("hide");
+    }
+  });
 }
 
-/* YEAR */
-document.getElementById("year").textContent=new Date().getFullYear();
+function openLightbox(item){
+  const image=item.querySelector("img");
+  document.getElementById("lightboxImage").src=image.src;
+  document.getElementById("lightbox").classList.add("show");
+}
+
+function closeLightbox(){
+  document.getElementById("lightbox").classList.remove("show");
+}
+
+document.addEventListener("keydown",function(e){
+  if(e.key==="Escape") closeLightbox();
+});
 </script>
 
 </body>
