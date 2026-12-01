@@ -7,169 +7,113 @@
 <meta name="theme-color" content="#f7f3e9">
 <title>SS PHOTOGRAPHY | Premium Event Galleries</title>
 <meta name="description" content="SS PHOTOGRAPHY - Beautiful wedding, event and online photo galleries. Discover, share and preserve your special memories.">
+
 <style>
 :root{
-  --bg:#f8f5ed;
-  --white:#ffffff;
-  --black:#171717;
-  --gold:#efbd43;
-  --gold2:#e4a92c;
-  --muted:#77746d;
-  --line:#e8e4dc;
-  --green:#18a957;
+  --bg:#f8f5ed;--white:#fff;--black:#171717;
+  --gold:#efbd43;--gold2:#e4a92c;--muted:#77746d;
+  --line:#e8e4dc;--green:#18a957;
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
-body{
-  margin:0;
-  font-family:Arial,Helvetica,sans-serif;
-  color:var(--black);
-  background:#fff;
-}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--black);background:#fff}
 a{text-decoration:none;color:inherit}
 img{display:block;max-width:100%}
 button{font:inherit;cursor:pointer}
 .container{width:min(1160px,92%);margin:auto}
 .section{padding:100px 0}
 .center{text-align:center}
-.small-label{
-  font-size:10px;letter-spacing:3px;color:#8b877e;
-  text-transform:uppercase;margin-bottom:18px
-}
-.heading{
-  font-size:clamp(30px,5vw,48px);
-  letter-spacing:-2px;line-height:1.1;font-weight:700;
-  margin:0 0 20px
-}
+.small-label{font-size:10px;letter-spacing:3px;color:#8b877e;text-transform:uppercase;margin-bottom:18px}
+.heading{font-size:clamp(30px,5vw,48px);letter-spacing:-2px;line-height:1.1;font-weight:700;margin:0 0 20px}
 .gold{color:var(--gold2)}
-.sub{
-  color:#6d6a64;line-height:1.8;font-size:15px;
-  max-width:650px;margin:0 auto
-}
-.btn{
-  display:inline-flex;align-items:center;justify-content:center;
-  gap:9px;padding:14px 23px;border-radius:40px;
-  background:var(--gold);color:#161616;font-size:13px;
-  font-weight:700;border:1px solid var(--gold);
-  transition:.25s
-}
+.sub{color:#6d6a64;line-height:1.8;font-size:15px;max-width:650px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 23px;border-radius:40px;background:var(--gold);color:#161616;font-size:13px;font-weight:700;border:1px solid var(--gold);transition:.25s}
 .btn:hover{background:#f5ce6d;transform:translateY(-2px)}
 .btn-outline{background:transparent;border-color:#ddd;color:#222}
 .btn-dark{background:#171717;color:#fff;border-color:#171717}
 .btn-small{padding:10px 16px;font-size:12px}
 
-/* NAVBAR */
-.nav-wrap{
-  position:sticky;top:0;z-index:100;
-  padding:14px 0;background:rgba(255,255,255,.9);
-  backdrop-filter:blur(14px)
-}
-.nav{
-  width:min(1160px,92%);margin:auto;
-  background:#fff;border:1px solid #eee;
-  border-radius:40px;padding:10px 17px;
-  display:flex;align-items:center;justify-content:space-between;
-  box-shadow:0 4px 18px rgba(0,0,0,.04)
-}
+/* NAV */
+.nav-wrap{position:sticky;top:0;z-index:100;padding:14px 0;background:rgba(255,255,255,.9);backdrop-filter:blur(14px)}
+.nav{width:min(1160px,92%);margin:auto;background:#fff;border:1px solid #eee;border-radius:40px;padding:10px 17px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 4px 18px rgba(0,0,0,.04)}
 .logo{font-weight:900;font-size:21px;letter-spacing:-1px}
 .logo span{color:var(--gold2)}
 .nav-links{display:flex;align-items:center;gap:24px}
 .nav-links a{font-size:12px;color:#555}
 .nav-links a:hover{color:#000}
 .nav-right{display:flex;align-items:center;gap:10px}
-.menu-btn{
-  border:0;background:#f4f2ee;width:35px;height:35px;
-  border-radius:50%;font-size:18px
-}
+.menu-btn{border:0;background:#f4f2ee;width:35px;height:35px;border-radius:50%;font-size:18px}
 .mobile-menu{display:none}
 
 /* HERO */
 .hero{background:var(--bg);padding:78px 0 50px;overflow:hidden}
 .hero-content{text-align:center}
-.pill{
-  display:inline-block;background:#fff;border:1px solid #ece7dc;
-  border-radius:40px;padding:9px 15px;
-  font-size:10px;letter-spacing:1px;color:#777;margin-bottom:24px
-}
-.hero h1{
-  font-size:clamp(38px,7vw,76px);
-  letter-spacing:-4px;line-height:.99;margin:0 auto 22px;
-  max-width:850px
-}
+.pill{display:inline-block;background:#fff;border:1px solid #ece7dc;border-radius:40px;padding:9px 15px;font-size:10px;letter-spacing:1px;color:#777;margin-bottom:24px}
+.hero h1{font-size:clamp(38px,7vw,76px);letter-spacing:-4px;line-height:.99;margin:0 auto 22px;max-width:850px}
 .hero-desc{font-size:14px;line-height:1.8;color:#666;max-width:600px;margin:0 auto}
 .hero-buttons{display:flex;justify-content:center;gap:12px;align-items:center;margin:28px 0 15px;flex-wrap:wrap}
 .hero-note{font-size:10px;color:#888;margin:0}
-.event-tags{
-  display:flex;justify-content:center;gap:12px;flex-wrap:wrap;
-  margin-top:38px;font-size:10px;color:#777;letter-spacing:1.5px
-}
+.event-tags{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:38px;font-size:10px;color:#777;letter-spacing:1.5px}
 .event-tags span::after{content:"•";color:var(--gold2);margin-left:12px}
 .event-tags span:last-child::after{display:none}
 
-/* FEATURE STRIP */
-.feature-strip{
-  display:grid;grid-template-columns:repeat(3,1fr);
-  background:white;border:1px solid var(--line);
-  border-radius:18px;padding:9px;margin:40px auto 25px;
-  gap:8px;box-shadow:0 12px 30px rgba(0,0,0,.05)
-}
-.feature-mini{
-  display:flex;align-items:center;gap:12px;
-  padding:13px;border-radius:12px
-}
+/* FEATURES STRIP */
+.feature-strip{display:grid;grid-template-columns:repeat(3,1fr);background:white;border:1px solid var(--line);border-radius:18px;padding:9px;margin:40px auto 25px;gap:8px;box-shadow:0 12px 30px rgba(0,0,0,.05)}
+.feature-mini{display:flex;align-items:center;gap:12px;padding:13px;border-radius:12px}
 .feature-mini:first-child{background:#fff9e9}
-.feature-icon{
-  width:37px;height:37px;border-radius:11px;
-  background:#fff2d2;display:grid;place-items:center;font-size:18px
-}
+.feature-icon{width:37px;height:37px;border-radius:11px;background:#fff2d2;display:grid;place-items:center;font-size:18px}
 .feature-mini h4{font-size:12px;margin:0 0 4px}
 .feature-mini p{font-size:10px;color:#777;margin:0}
 
-/* DASHBOARD MOCKUP */
-.dashboard{
-  background:#fff;border:1px solid #e8e8e8;border-radius:20px;
-  padding:12px;box-shadow:0 22px 55px rgba(0,0,0,.1);
-  overflow:hidden;text-align:left
-}
-.browser-top{
-  height:28px;display:flex;align-items:center;gap:5px;
-  padding:0 5px 9px
-}
-.dot{width:7px;height:7px;border-radius:50%;background:#f2a4a4}
+/* PREMIUM DASHBOARD */
+.dashboard{background:#fff;border:1px solid #e8e5de;border-radius:22px;padding:12px;box-shadow:0 28px 75px rgba(25,20,10,.12);overflow:hidden;text-align:left}
+.browser-top{height:34px;display:flex;align-items:center;gap:6px;padding:0 7px 10px}
+.dot{width:8px;height:8px;border-radius:50%;background:#f2a4a4}
 .dot:nth-child(2){background:#eac66c}
 .dot:nth-child(3){background:#78c999}
-.browser-url{
-  margin:auto;background:#f7f7f7;border-radius:20px;
-  font-size:9px;color:#888;padding:5px 20px
-}
-.dash-body{display:grid;grid-template-columns:145px 1fr;min-height:370px;border:1px solid #eee;border-radius:12px;overflow:hidden}
-.dash-sidebar{background:#fbfbfb;border-right:1px solid #eee;padding:15px}
-.dash-brand{font-weight:900;font-size:13px;margin-bottom:20px}
+.browser-url{margin:auto;background:#f5f4f1;border-radius:20px;font-size:9px;color:#888;padding:6px 24px}
+.dash-body{display:grid;grid-template-columns:180px 1fr;min-height:490px;border:1px solid #eae8e3;border-radius:14px;overflow:hidden;background:#fff}
+.dash-sidebar{background:#faf9f6;border-right:1px solid #ece9e2;padding:20px 13px}
+.dash-brand{font-weight:900;font-size:17px;margin:0 0 24px;padding:0 8px;letter-spacing:-.6px}
 .dash-brand span{color:var(--gold2)}
-.dash-nav{font-size:10px;color:#777;padding:10px 9px;border-radius:7px;margin:3px 0}
-.dash-nav.active{background:#242e40;color:#fff}
-.dash-main{padding:18px;background:#fff}
-.dash-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:15px}
-.dash-head h3{font-size:15px;margin:0}
-.dash-head p{font-size:9px;color:#888;margin:5px 0 0}
-.dash-create{background:var(--gold);border:0;border-radius:20px;padding:8px 12px;font-size:9px}
+.dash-nav{font-size:11px;color:#777;padding:12px 11px;border-radius:9px;margin:5px 0;display:flex;align-items:center;gap:9px}
+.dash-nav.active{background:#202a3c;color:white;box-shadow:0 5px 12px rgba(32,42,60,.15)}
+.dash-nav:hover:not(.active){background:#f0eee8}
+.dash-main{padding:24px;background:#fff;min-width:0}
+.dash-welcome{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:23px}
+.dash-welcome h3{font-size:20px;letter-spacing:-.7px;margin:0}
+.dash-welcome p{font-size:10px;color:#999;margin:6px 0 0}
+.dash-profile{display:flex;align-items:center;gap:8px;font-size:10px;color:#555}
+.dash-avatar{width:33px;height:33px;border-radius:50%;background:#f5e5b7;display:grid;place-items:center;font-size:15px}
+.dash-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:24px}
+.dash-stat{border:1px solid #eeeae3;border-radius:12px;padding:13px;background:#fdfcf9}
+.dash-stat span{display:block;font-size:9px;color:#999;margin-bottom:7px}
+.dash-stat strong{font-size:20px;letter-spacing:-1px}
+.dash-stat small{display:block;font-size:8px;color:#18a957;margin-top:5px}
+.dash-gallery-title{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.dash-gallery-title h4{font-size:14px;margin:0}
+.dash-gallery-title p{font-size:9px;color:#999;margin:5px 0 0}
+.dash-create{background:var(--gold);border:0;border-radius:22px;padding:10px 14px;font-size:10px;font-weight:700}
 .dash-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.dash-card{border:1px solid #eee;border-radius:10px;overflow:hidden}
+.dash-card{border:1px solid #eeeae4;border-radius:12px;overflow:hidden;background:#fff;transition:.25s}
+.dash-card:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(0,0,0,.07)}
+.dash-cover{position:relative}
 .dash-card img{height:125px;width:100%;object-fit:cover}
-.dash-card h4{font-size:10px;margin:9px 9px 4px}
-.dash-card p{font-size:8px;color:#999;margin:0 9px 9px}
-.dash-extra{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
-.placeholder-card{height:80px;background:#f6f6f6;border-radius:9px}
+.dash-status{position:absolute;top:8px;left:8px;padding:5px 8px;border-radius:20px;background:#e9f8ee;color:#168645;font-size:8px;font-weight:700}
+.dash-status.draft{background:#fff3d7;color:#a77817}
+.dash-card h4{font-size:10px;margin:10px 10px 5px}
+.dash-card p{font-size:8px;color:#999;margin:0 10px 10px}
+.dash-card-footer{border-top:1px solid #f0eee9;display:flex;justify-content:space-between;align-items:center;padding:9px 10px;font-size:8px;color:#777}
+.dash-manage{color:#333;font-weight:700}
+.dash-extra{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:13px}
+.placeholder-card{min-height:65px;background:#faf9f6;border:1px solid #f0eee8;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:9px;color:#aaa}
 .explore{text-align:center;margin:25px 0 0}
 .explore .btn{min-width:220px}
 
 /* CATEGORIES */
 .categories{padding:50px 0 75px}
 .category-row{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
-.category{
-  background:#fff;border:1px solid #eee;border-radius:17px;
-  overflow:hidden;text-align:center;box-shadow:0 5px 18px rgba(0,0,0,.03)
-}
+.category{background:#fff;border:1px solid #eee;border-radius:17px;overflow:hidden;text-align:center;box-shadow:0 5px 18px rgba(0,0,0,.03)}
 .category img{width:100%;height:130px;object-fit:cover}
 .category p{font-size:11px;margin:12px 5px}
 
@@ -181,43 +125,26 @@ button{font:inherit;cursor:pointer}
 .ai-feature .sub{margin-bottom:24px}
 .ai-feature h3{font-size:23px;letter-spacing:-1px;margin:0 0 15px}
 .ai-feature .sub.left{margin:0;max-width:750px}
-.ai-demo{
-  border:1px solid #eee;border-radius:22px;background:#fafafa;
-  padding:35px;margin-top:30px;display:flex;justify-content:center;
-  align-items:center;min-height:380px;box-shadow:0 12px 35px rgba(0,0,0,.04)
-}
-.phone{
-  border:9px solid #191919;border-radius:36px;
-  width:210px;background:white;padding:12px;
-  box-shadow:0 14px 40px rgba(0,0,0,.12)
-}
+.ai-demo{border:1px solid #eee;border-radius:22px;background:#fafafa;padding:35px;margin-top:30px;display:flex;justify-content:center;align-items:center;min-height:380px;box-shadow:0 12px 35px rgba(0,0,0,.04)}
+.phone{border:9px solid #191919;border-radius:36px;width:210px;background:white;padding:12px;box-shadow:0 14px 40px rgba(0,0,0,.12)}
 .phone-top{font-size:9px;margin:5px 0 12px}
-.face-result{
-  border:1px solid #eee;border-radius:12px;padding:9px;
-  font-size:9px;margin-bottom:12px;background:#fbfbfb
-}
+.face-result{border:1px solid #eee;border-radius:12px;padding:9px;font-size:9px;margin-bottom:12px;background:#fbfbfb}
 .face-result img{width:35px;height:35px;object-fit:cover;border-radius:50%;float:left;margin-right:8px}
 .phone-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
 .phone-grid img{height:75px;width:100%;object-fit:cover;border-radius:5px}
 .benefit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-.benefit{
-  border:1px solid #eee;border-radius:18px;padding:25px;
-  box-shadow:0 8px 22px rgba(0,0,0,.03)
-}
+.benefit{border:1px solid #eee;border-radius:18px;padding:25px;box-shadow:0 8px 22px rgba(0,0,0,.03)}
 .benefit .icon{width:38px;height:38px;border-radius:12px;background:#f5f4f0;display:grid;place-items:center;margin-bottom:18px}
 .benefit h3{font-size:15px;margin:0 0 10px}
 .benefit p{font-size:12px;color:#777;line-height:1.8;margin:0}
 
-/* DRIVE VS GALLERY */
+/* COMPARISON */
 .compare{background:#fafafa;border:1px solid #eee;border-radius:22px;padding:24px}
 .compare-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .compare-card{border-radius:18px;padding:20px;background:#f1efeb}
 .compare-card.good{background:#fff;border:1px solid #f0d580}
 .compare-title{font-size:10px;color:#888;letter-spacing:1px;margin-bottom:15px}
-.drive-ui,.gallery-ui{
-  background:white;border-radius:12px;padding:15px;
-  min-height:190px
-}
+.drive-ui,.gallery-ui{background:white;border-radius:12px;padding:15px;min-height:190px}
 .drive-toolbar{display:flex;gap:6px;align-items:center;font-size:10px;color:#777;margin-bottom:15px}
 .drive-images{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
 .drive-images img{height:80px;width:100%;object-fit:cover;border-radius:5px}
@@ -229,7 +156,7 @@ button{font:inherit;cursor:pointer}
 .compare-points{font-size:11px;line-height:2;color:#555;margin-top:18px}
 .compare-points div{margin:4px 0}
 
-/* GALLERY / ROI */
+/* INFO CARDS */
 .two-cards{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .info-card{border:1px solid #eee;border-radius:20px;overflow:hidden;box-shadow:0 8px 30px rgba(0,0,0,.04)}
 .info-card img{width:100%;height:250px;object-fit:cover;background:#f5f5f5}
@@ -239,7 +166,7 @@ button{font:inherit;cursor:pointer}
 .info-body p{font-size:12px;color:#777;line-height:1.8}
 .info-body a{font-size:11px;text-decoration:underline;font-weight:700}
 
-/* PLATFORM CARDS */
+/* PLATFORM */
 .platform-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
 .platform-card{border:1px solid #eee;border-radius:20px;overflow:hidden}
 .platform-card img{height:280px;width:100%;object-fit:cover;background:#f4f4f4}
@@ -256,24 +183,21 @@ button{font:inherit;cursor:pointer}
 .extra-card h3{font-size:18px;margin:0 0 8px}
 .extra-card p{font-size:12px;color:#777;line-height:1.7;margin:0}
 
-/* TV SECTION */
+/* TV */
 .tv-section{background:#eee6d7;padding:100px 0;text-align:center}
 .tv-section h2{font-size:clamp(32px,5vw,52px);letter-spacing:-2px;margin:0 0 20px}
 .tv-section p{max-width:550px;margin:0 auto 25px;color:#777;line-height:1.8;font-size:13px}
-.tv-screen{
-  margin:50px auto 0;max-width:850px;
-  background:#111;border:12px solid #262626;border-radius:15px;
-  aspect-ratio:16/9;display:grid;place-items:center;
-  box-shadow:0 25px 40px rgba(0,0,0,.15)
-}
+.tv-screen{margin:50px auto 0;max-width:850px;background:#111;border:12px solid #262626;border-radius:15px;aspect-ratio:16/9;display:grid;place-items:center;box-shadow:0 25px 40px rgba(0,0,0,.15)}
 .tv-screen h3{color:white;font-size:clamp(25px,5vw,55px);letter-spacing:-2px}
 .tv-screen h3 span{color:var(--gold)}
 
-/* CONTACT & FOOTER */
+/* CONTACT */
 .contact-section{padding:90px 0}
 .contact-box{background:#faf7f0;border:1px solid #eee;border-radius:24px;padding:45px;text-align:center}
 .contact-box h2{font-size:36px;letter-spacing:-2px;margin:0 0 15px}
 .contact-box p{font-size:13px;color:#777;line-height:1.8;max-width:550px;margin:0 auto 24px}
+
+/* FOOTER */
 .footer{background:#171717;color:white;padding:55px 0 25px}
 .footer-top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
 .footer .logo{font-size:25px}
@@ -283,502 +207,299 @@ button{font:inherit;cursor:pointer}
 .footer-bottom{border-top:1px solid #333;margin-top:35px;padding-top:20px;font-size:10px;color:#888;display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
 
 /* WHATSAPP */
-.whatsapp{
-  position:fixed;bottom:22px;right:22px;z-index:200;
-  background:#19ad59;color:white;border-radius:50%;
-  width:52px;height:52px;display:grid;place-items:center;
-  font-size:23px;box-shadow:0 8px 20px rgba(0,0,0,.18)
-}
+.whatsapp{position:fixed;bottom:22px;right:22px;z-index:200;background:#19ad59;color:white;border-radius:50%;width:52px;height:52px;display:grid;place-items:center;font-size:23px;box-shadow:0 8px 20px rgba(0,0,0,.18)}
 .whatsapp:hover{transform:scale(1.06)}
 
 /* RESPONSIVE */
 @media(max-width:850px){
-  .nav-links{display:none}
-  .mobile-menu{display:none;position:absolute;top:70px;left:4%;right:4%;
-    background:white;border:1px solid #eee;border-radius:18px;padding:15px;
-    box-shadow:0 10px 30px rgba(0,0,0,.1)}
-  .mobile-menu.open{display:grid;gap:14px}
-  .mobile-menu a{font-size:13px;padding:5px}
-  .hero{padding-top:55px}
-  .dash-body{grid-template-columns:100px 1fr}
-  .dash-sidebar{padding:10px}
-  .dash-nav{font-size:8px;padding:8px 5px}
-  .dash-main{padding:12px}
-  .dash-card img{height:95px}
-  .dash-extra .placeholder-card{height:60px}
-  .category-row{grid-template-columns:repeat(3,1fr)}
-  .category img{height:115px}
+ .nav-links{display:none}
+ .mobile-menu{display:none;position:absolute;top:70px;left:4%;right:4%;background:white;border:1px solid #eee;border-radius:18px;padding:15px;box-shadow:0 10px 30px rgba(0,0,0,.1)}
+ .mobile-menu.open{display:grid;gap:14px}
+ .mobile-menu a{font-size:13px;padding:5px}
+ .hero{padding-top:55px}
+ .dash-body{grid-template-columns:140px 1fr}
+ .dash-sidebar{padding:14px 8px}
+ .dash-nav{font-size:9px;padding:10px 7px}
+ .dash-main{padding:16px}
+ .dash-card img{height:100px}
+ .category-row{grid-template-columns:repeat(3,1fr)}
+ .category img{height:115px}
 }
 @media(max-width:600px){
-  .section{padding:70px 0}
-  .hero h1{letter-spacing:-2px}
-  .hero-desc{font-size:12px}
-  .feature-strip{grid-template-columns:1fr}
-  .feature-mini{padding:10px}
-  .dash-body{grid-template-columns:1fr}
-  .dash-sidebar{display:none}
-  .dash-grid{grid-template-columns:repeat(2,1fr)}
-  .dash-card img{height:100px}
-  .dash-extra{grid-template-columns:repeat(2,1fr)}
-  .category-row{grid-template-columns:repeat(2,1fr);gap:9px}
-  .category img{height:125px}
-  .ai-feature h2{font-size:30px}
-  .ai-feature h3{font-size:20px}
-  .ai-demo{padding:20px;min-height:300px}
-  .benefit-grid{grid-template-columns:1fr}
-  .compare-grid{grid-template-columns:1fr}
-  .compare{padding:12px}
-  .two-cards,.platform-grid,.extras-grid{grid-template-columns:1fr}
-  .info-card img,.platform-card img,.extra-card img{height:210px}
-  .tv-section{padding:75px 0}
-  .tv-screen{border-width:7px}
-  .contact-box{padding:30px 18px}
-  .contact-box h2{font-size:30px}
-  .footer-bottom{display:block}
-  .footer-bottom span{display:block;margin-top:10px}
+ .section{padding:70px 0}
+ .hero h1{letter-spacing:-2px}
+ .hero-desc{font-size:12px}
+ .feature-strip{grid-template-columns:1fr}
+ .feature-mini{padding:10px}
+ .dash-body{grid-template-columns:1fr}
+ .dash-sidebar{display:none}
+ .dash-main{padding:13px}
+ .dash-welcome h3{font-size:16px}
+ .dash-profile{font-size:0}
+ .dash-stats{gap:6px}
+ .dash-stat{padding:10px 7px}
+ .dash-stat strong{font-size:16px}
+ .dash-grid{grid-template-columns:repeat(2,1fr);gap:9px}
+ .dash-card img{height:95px}
+ .dash-extra{grid-template-columns:repeat(2,1fr);gap:8px}
+ .dash-gallery-title h4{font-size:12px}
+ .dash-create{padding:9px 10px;font-size:9px}
+ .category-row{grid-template-columns:repeat(2,1fr);gap:9px}
+ .category img{height:125px}
+ .ai-feature h2{font-size:30px}
+ .ai-feature h3{font-size:20px}
+ .ai-demo{padding:20px;min-height:300px}
+ .benefit-grid{grid-template-columns:1fr}
+ .compare-grid{grid-template-columns:1fr}
+ .compare{padding:12px}
+ .two-cards,.platform-grid,.extras-grid{grid-template-columns:1fr}
+ .info-card img,.platform-card img,.extra-card img{height:210px}
+ .tv-section{padding:75px 0}
+ .tv-screen{border-width:7px}
+ .contact-box{padding:30px 18px}
+ .contact-box h2{font-size:30px}
+ .footer-bottom{display:block}
+ .footer-bottom span{display:block;margin-top:10px}
 }
 </style>
 </head>
+
 <body>
 
 <!-- NAVIGATION -->
 <div class="nav-wrap">
-  <nav class="nav">
-    <a class="logo" href="#home">SS <span>PHOTOGRAPHY</span></a>
-    <div class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#gallery">Gallery</a>
-      <a href="#features">Features</a>
-      <a href="#online-gallery">Online Gallery</a>
-      <a href="#contact">Contact</a>
-    </div>
-    <div class="nav-right">
-      <a href="#contact" class="btn btn-small">Login</a>
-      <button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
-    </div>
-  </nav>
-  <div class="mobile-menu" id="mobileMenu">
-    <a href="#home">Home</a>
-    <a href="#gallery">Gallery</a>
-    <a href="#features">Features</a>
-    <a href="#online-gallery">Online Gallery</a>
-    <a href="#contact">Contact</a>
-  </div>
+<nav class="nav">
+<a class="logo" href="#home">SS <span>PHOTOGRAPHY</span></a>
+<div class="nav-links">
+<a href="#home">Home</a><a href="#gallery">Gallery</a>
+<a href="#features">Features</a><a href="#online-gallery">Online Gallery</a><a href="#contact">Contact</a>
+</div>
+<div class="nav-right">
+<a href="#contact" class="btn btn-small">Login</a>
+<button class="menu-btn" id="menuBtn" aria-label="Menu">☰</button>
+</div>
+</nav>
+<div class="mobile-menu" id="mobileMenu">
+<a href="#home">Home</a><a href="#gallery">Gallery</a>
+<a href="#features">Features</a><a href="#online-gallery">Online Gallery</a><a href="#contact">Contact</a>
+</div>
 </div>
 
 <!-- HERO -->
 <section class="hero" id="home">
-  <div class="container hero-content">
-    <div class="pill">✦ YOUR MEMORIES, BEAUTIFULLY ORGANIZED</div>
-    <h1>Photo Gallery for<br><span class="gold">Every Special Moment</span></h1>
-    <p class="hero-desc">
-      Share every beautiful moment with a premium online photo gallery.
-      Discover memories, explore event collections and keep your
-      photographs beautifully organized.
-    </p>
-    <div class="hero-buttons">
-      <a href="#gallery" class="btn">Explore Gallery →</a>
-      <a href="#features" class="btn btn-outline">Discover Features</a>
-    </div>
-    <p class="hero-note">Beautiful Memories • Easy Sharing • Your Personal Gallery</p>
-    <div class="event-tags">
-      <span>WEDDINGS</span><span>EVENTS</span><span>SPORTS</span>
-      <span>FESTIVALS</span><span>PORTRAITS</span>
-    </div>
-  </div>
+<div class="container hero-content">
+<div class="pill">✦ YOUR MEMORIES, BEAUTIFULLY ORGANIZED</div>
+<h1>Photo Gallery for<br><span class="gold">Every Special Moment</span></h1>
+<p class="hero-desc">Share every beautiful moment with a premium online photo gallery. Discover memories, explore event collections and keep your photographs beautifully organized.</p>
+<div class="hero-buttons">
+<a href="#gallery" class="btn">Explore Gallery →</a>
+<a href="#features" class="btn btn-outline">Discover Features</a>
+</div>
+<p class="hero-note">Beautiful Memories • Easy Sharing • Your Personal Gallery</p>
+<div class="event-tags"><span>WEDDINGS</span><span>EVENTS</span><span>SPORTS</span><span>FESTIVALS</span><span>PORTRAITS</span></div>
+</div>
 
-  <div class="container">
-    <div class="feature-strip">
-      <div class="feature-mini">
-        <div class="feature-icon">▣</div>
-        <div><h4>Online Gallery</h4><p>Beautiful photo collections</p></div>
-      </div>
-      <div class="feature-mini">
-        <div class="feature-icon">✦</div>
-        <div><h4>Photo Selection</h4><p>Choose your favorite shots</p></div>
-      </div>
-      <div class="feature-mini">
-        <div class="feature-icon">◉</div>
-        <div><h4>Easy Sharing</h4><p>Share with friends & family</p></div>
-      </div>
-    </div>
+<div class="container">
+<div class="feature-strip">
+<div class="feature-mini"><div class="feature-icon">▣</div><div><h4>Online Gallery</h4><p>Beautiful photo collections</p></div></div>
+<div class="feature-mini"><div class="feature-icon">✦</div><div><h4>Photo Selection</h4><p>Choose your favorite shots</p></div></div>
+<div class="feature-mini"><div class="feature-icon">◉</div><div><h4>Easy Sharing</h4><p>Share with friends & family</p></div></div>
+</div>
 
-    <!-- Dashboard visual mockup -->
-    <div class="dashboard">
-      <div class="browser-top">
-        <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-        <div class="browser-url">ssphotography.in / my-events</div>
-        <span style="font-size:9px;color:#999">•••</span>
-      </div>
-      <div class="dash-body">
-        <aside class="dash-sidebar">
-          <div class="dash-brand">SS <span>PHOTO</span></div>
-          <div class="dash-nav active">⌂ &nbsp; Home</div>
-          <div class="dash-nav">▣ &nbsp; My Events</div>
-          <div class="dash-nav">＋ &nbsp; Create Gallery</div>
-          <div class="dash-nav">◈ &nbsp; Branding</div>
-          <div class="dash-nav">✦ &nbsp; Highlights</div>
-          <div class="dash-nav">▤ &nbsp; Analytics</div>
-          <div class="dash-nav">⚙ &nbsp; Settings</div>
-        </aside>
-        <main class="dash-main">
-          <div class="dash-head">
-            <div><h3>My Event Galleries</h3><p>Your memories in one place</p></div>
-            <button class="dash-create">+ Create Gallery</button>
-          </div>
-          <div class="dash-grid">
-            <div class="dash-card">
-              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Wedding gallery">
-              <h4>Wedding Moments</h4><p>Wedding · 250 Photos</p>
-            </div>
-            <div class="dash-card">
-              <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=600&q=80" alt="Wedding couple">
-              <h4>Beautiful Couple</h4><p>Wedding · 180 Photos</p>
-            </div>
-            <div class="dash-card">
-              <img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=600&q=80" alt="Wedding celebration">
-              <h4>Celebration</h4><p>Event · 320 Photos</p>
-            </div>
-          </div>
-          <div class="dash-extra">
-            <div class="placeholder-card"></div><div class="placeholder-card"></div><div class="placeholder-card"></div>
-          </div>
-        </main>
-      </div>
-    </div>
-    <div class="explore"><a class="btn" href="#gallery">Explore Photo Gallery →</a></div>
-  </div>
+<!-- UPDATED DASHBOARD MOCKUP -->
+<div class="dashboard">
+<div class="browser-top">
+<span class="dot"></span><span class="dot"></span><span class="dot"></span>
+<div class="browser-url">ssphotography.in / dashboard</div>
+<span style="font-size:9px;color:#999">•••</span>
+</div>
+
+<div class="dash-body">
+<aside class="dash-sidebar">
+<div class="dash-brand">SS <span>PHOTO</span></div>
+<div class="dash-nav active">⌂ &nbsp; Home</div>
+<div class="dash-nav">▣ &nbsp; My Events</div>
+<div class="dash-nav">＋ &nbsp; Create Gallery</div>
+<div class="dash-nav">◈ &nbsp; Branding</div>
+<div class="dash-nav">✦ &nbsp; Highlights</div>
+<div class="dash-nav">▤ &nbsp; Analytics</div>
+<div class="dash-nav">⚙ &nbsp; Settings</div>
+</aside>
+
+<main class="dash-main">
+<div class="dash-welcome">
+<div><h3>Welcome Back! 👋</h3><p>Here's what's happening with your galleries.</p></div>
+<div class="dash-profile"><div class="dash-avatar">📷</div><span>Photographer</span></div>
+</div>
+
+<div class="dash-stats">
+<div class="dash-stat"><span>Total Galleries</span><strong>12</strong><small>↑ Your collections</small></div>
+<div class="dash-stat"><span>Total Photos</span><strong>2,480</strong><small>✦ Memories saved</small></div>
+<div class="dash-stat"><span>Client Views</span><strong>856</strong><small>↑ Gallery visits</small></div>
+</div>
+
+<div class="dash-gallery-title">
+<div><h4>My Event Galleries</h4><p>Your memories in one place</p></div>
+<button class="dash-create">＋ Create Gallery</button>
+</div>
+
+<div class="dash-grid">
+<div class="dash-card">
+<div class="dash-cover">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=600&q=80" alt="Wedding gallery">
+<span class="dash-status">Published</span>
+</div>
+<h4>Wedding Moments</h4><p>Wedding · 250 Photos</p>
+<div class="dash-card-footer"><span>📅 12 Nov 2026</span><span class="dash-manage">Manage ↗</span></div>
+</div>
+<div class="dash-card">
+<div class="dash-cover">
+<img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=600&q=80" alt="Wedding couple">
+<span class="dash-status">Published</span>
+</div>
+<h4>Beautiful Couple</h4><p>Wedding · 180 Photos</p>
+<div class="dash-card-footer"><span>📅 08 Nov 2026</span><span class="dash-manage">Manage ↗</span></div>
+</div>
+<div class="dash-card">
+<div class="dash-cover">
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=600&q=80" alt="Celebration event">
+<span class="dash-status draft">Draft</span>
+</div>
+<h4>Celebration</h4><p>Event · 320 Photos</p>
+<div class="dash-card-footer"><span>📅 02 Nov 2026</span><span class="dash-manage">Manage ↗</span></div>
+</div>
+</div>
+
+<div class="dash-extra">
+<div class="placeholder-card">＋ Add Gallery</div>
+<div class="placeholder-card">✦ Your Highlights</div>
+<div class="placeholder-card">▤ View Analytics</div>
+</div>
+</main>
+</div>
+</div>
+<div class="explore"><a class="btn" href="#gallery">Explore Photo Gallery →</a></div>
+</div>
 </section>
 
 <!-- CATEGORY CARDS -->
-<section class="categories" id="gallery">
-  <div class="container">
-    <div class="category-row">
-      <a class="category" href="#online-gallery">
-        <img src="https://images.unsplash.com/photo-1502680090000-0c7f7f4f6b3c?auto=format&fit=crop&w=500&q=80" alt="Sports">
-        <p>Sports</p>
-      </a>
-      <a class="category" href="#online-gallery">
-        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=500&q=80" alt="Wedding">
-        <p>Weddings</p>
-      </a>
-      <a class="category" href="#online-gallery">
-        <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=500&q=80" alt="Music festival">
-        <p>Music Festivals</p>
-      </a>
-      <a class="category" href="#online-gallery">
-        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=500&q=80" alt="Corporate event">
-        <p>Corporate Events</p>
-      </a>
-      <a class="category" href="#online-gallery">
-        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=500&q=80" alt="School">
-        <p>Schools</p>
-      </a>
-      <a class="category" href="#online-gallery">
-        <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=500&q=80" alt="Events">
-        <p>Events</p>
-      </a>
-    </div>
-  </div>
-</section>
+<section class="categories" id="gallery"><div class="container"><div class="category-row">
+<a class="category" href="#online-gallery"><img src="https://images.unsplash.com/photo-1502680090000-0c7f7f4f6b3c?auto=format&fit=crop&w=500&q=80" alt="Sports"><p>Sports</p></a>
+<a class="category" href="#online-gallery"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=500&q=80" alt="Wedding"><p>Weddings</p></a>
+<a class="category" href="#online-gallery"><img src="https://images.unsplash.com/photo-1506157786151-b8491531f063?auto=format&fit=crop&w=500&q=80" alt="Music festival"><p>Music Festivals</p></a>
+<a class="category" href="#online-gallery"><img src="https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=500&q=80" alt="Corporate event"><p>Corporate Events</p></a>
+<a class="category" href="#online-gallery"><img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=500&q=80" alt="School"><p>Schools</p></a>
+<a class="category" href="#online-gallery"><img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=500&q=80" alt="Events"><p>Events</p></a>
+</div></div></section>
 
 <!-- AI PHOTO SHARING -->
-<section class="ai-section" id="features">
-  <div class="container">
-    <div class="ai-intro">
-      <div class="small-label">AI-POWERED PHOTO ORGANIZATION</div>
-      <h2 class="heading">Unlock the true potential<br>of your <span class="gold">photo memories</span></h2>
-      <p class="sub">Capture and distribute the precious moments</p>
-    </div>
-
-    <div class="ai-feature">
-      <h3>AI Face Recognition Photo Sharing</h3>
-      <p class="sub left">
-        Imagine guests finding their own event photos. Smart photo organization
-        can make it easier to browse, discover and share memorable moments.
-      </p>
-      <div style="margin-top:22px">
-        <a class="btn" href="#contact">Explore Photo Sharing →</a>
-        <a href="#online-gallery" style="font-size:12px;margin-left:15px">Explore Gallery</a>
-      </div>
-
-      <div class="ai-demo">
-        <div class="phone">
-          <div class="phone-top">‹ &nbsp; Face Gallery</div>
-          <div class="face-result">
-            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Profile">
-            <strong>Photo Collection</strong><br><span style="color:#999">Memories found in gallery</span>
-            <div style="clear:both"></div>
-          </div>
-          <div class="phone-grid">
-            <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
-            <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
-            <img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
-            <img src="https://images.unsplash.com/photo-1520857014577-2c5f8e6a9b13?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
-            <img src="https://images.unsplash.com/photo-1530026405186-ed6b7c3a0b18?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
-            <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
-          </div>
-        </div>
-      </div>
-
-      <div class="benefit-grid">
-        <div class="benefit">
-          <div class="icon">♙</div>
-          <h3>Smart Photo Organization</h3>
-          <p>Organize your photos into beautiful collections and albums to make browsing easier for everyone.</p>
-        </div>
-        <div class="benefit">
-          <div class="icon">♧</div>
-          <h3>Easy & Secure Sharing</h3>
-          <p>Share photo collections with friends and family using convenient links and privacy options.</p>
-        </div>
-        <div class="benefit">
-          <div class="icon">⌕</div>
-          <h3>Effortless Photo Search</h3>
-          <p>Find and revisit your favorite event memories through organized collections.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="ai-section" id="features"><div class="container">
+<div class="ai-intro"><div class="small-label">AI-POWERED PHOTO ORGANIZATION</div>
+<h2 class="heading">Unlock the true potential<br>of your <span class="gold">photo memories</span></h2>
+<p class="sub">Capture and distribute the precious moments</p></div>
+<div class="ai-feature">
+<h3>AI Face Recognition Photo Sharing</h3>
+<p class="sub left">Imagine guests finding their own event photos. Smart photo organization can make it easier to browse, discover and share memorable moments.</p>
+<div style="margin-top:22px"><a class="btn" href="#contact">Explore Photo Sharing →</a><a href="#online-gallery" style="font-size:12px;margin-left:15px">Explore Gallery</a></div>
+<div class="ai-demo"><div class="phone">
+<div class="phone-top">‹ &nbsp; Face Gallery</div>
+<div class="face-result"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" alt="Profile"><strong>Photo Collection</strong><br><span style="color:#999">Memories found in gallery</span><div style="clear:both"></div></div>
+<div class="phone-grid">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
+<img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
+<img src="https://images.unsplash.com/photo-1520857014577-2c5f8e6a9b13?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
+<img src="https://images.unsplash.com/photo-1530026405186-ed6b7c3a0b18?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
+<img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=200&q=80" alt="Gallery photo">
+</div></div></div>
+<div class="benefit-grid">
+<div class="benefit"><div class="icon">♙</div><h3>Smart Photo Organization</h3><p>Organize your photos into beautiful collections and albums to make browsing easier for everyone.</p></div>
+<div class="benefit"><div class="icon">♧</div><h3>Easy & Secure Sharing</h3><p>Share photo collections with friends and family using convenient links and privacy options.</p></div>
+<div class="benefit"><div class="icon">⌕</div><h3>Effortless Photo Search</h3><p>Find and revisit your favorite event memories through organized collections.</p></div>
+</div></div></section>
 
 <!-- ONLINE GALLERY COMPARISON -->
-<section class="section" id="online-gallery">
-  <div class="container">
-    <div class="center" style="margin-bottom:45px">
-      <div class="small-label">ONLINE GALLERY · BRANDING</div>
-      <h2 class="heading">Your work deserves more<br>than a <span class="gold">folder of photos.</span></h2>
-      <p class="sub">A photo gallery should look beautiful, be easy to explore and help showcase your photography.</p>
-    </div>
-
-    <div class="compare">
-      <div class="compare-grid">
-        <div class="compare-card">
-          <div class="compare-title">SHARED AS A BASIC PHOTO FOLDER</div>
-          <div class="drive-ui">
-            <div class="drive-toolbar">◈ Drive &nbsp; • &nbsp; Shared photos</div>
-            <div class="drive-images">
-              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=300&q=80" alt="Photo">
-              <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=300&q=80" alt="Photo">
-              <img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=300&q=80" alt="Photo">
-              <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=300&q=80" alt="Photo">
-              <img src="https://images.unsplash.com/photo-1520857014577-2c5f8e6a9b13?auto=format&fit=crop&w=300&q=80" alt="Photo">
-              <img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=300&q=80" alt="Photo">
-            </div>
-          </div>
-          <div class="compare-points">
-            <div>✕ No studio branding</div>
-            <div>✕ Generic file lists</div>
-            <div>✕ Guests browse everything themselves</div>
-          </div>
-        </div>
-
-        <div class="compare-card good">
-          <div class="compare-title">SHARED AS A BEAUTIFUL ONLINE GALLERY</div>
-          <div class="gallery-ui">
-            <h3>Special Moments</h3>
-            <p style="font-size:10px;color:#999">A collection of memories</p>
-            <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=300&q=80" alt="Couple">
-            <div class="gallery-thumbs">
-              <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=200&q=80" alt="Gallery">
-              <img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=200&q=80" alt="Gallery">
-              <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=200&q=80" alt="Gallery">
-              <img src="https://images.unsplash.com/photo-1520857014577-2c5f8e6a9b13?auto=format&fit=crop&w=200&q=80" alt="Gallery">
-            </div>
-          </div>
-          <div class="compare-points">
-            <div>✓ Beautiful gallery layout</div>
-            <div>✓ Studio identity & cover image</div>
-            <div>✓ Memories presented elegantly</div>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="center" style="margin-top:28px">
-      <a class="btn" href="#contact">Create Your Gallery →</a>
-    </div>
-  </div>
-</section>
+<section class="section" id="online-gallery"><div class="container">
+<div class="center" style="margin-bottom:45px"><div class="small-label">ONLINE GALLERY · BRANDING</div>
+<h2 class="heading">Your work deserves more<br>than a <span class="gold">folder of photos.</span></h2>
+<p class="sub">A photo gallery should look beautiful, be easy to explore and help showcase your photography.</p></div>
+<div class="compare"><div class="compare-grid">
+<div class="compare-card"><div class="compare-title">SHARED AS A BASIC PHOTO FOLDER</div><div class="drive-ui"><div class="drive-toolbar">◈ Drive &nbsp; • &nbsp; Shared photos</div><div class="drive-images">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=300&q=80" alt="Photo">
+<img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=300&q=80" alt="Photo">
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=300&q=80" alt="Photo">
+<img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=300&q=80" alt="Photo">
+<img src="https://images.unsplash.com/photo-1520857014577-2c5f8e6a9b13?auto=format&fit=crop&w=300&q=80" alt="Photo">
+<img src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=300&q=80" alt="Photo">
+</div></div><div class="compare-points"><div>✕ No studio branding</div><div>✕ Generic file lists</div><div>✕ Guests browse everything themselves</div></div></div>
+<div class="compare-card good"><div class="compare-title">SHARED AS A BEAUTIFUL ONLINE GALLERY</div><div class="gallery-ui"><h3>Special Moments</h3><p style="font-size:10px;color:#999">A collection of memories</p><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=300&q=80" alt="Couple"><div class="gallery-thumbs">
+<img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=200&q=80" alt="Gallery">
+<img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=200&q=80" alt="Gallery">
+<img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=200&q=80" alt="Gallery">
+<img src="https://images.unsplash.com/photo-1520857014577-2c5f8e6a9b13?auto=format&fit=crop&w=200&q=80" alt="Gallery">
+</div></div><div class="compare-points"><div>✓ Beautiful gallery layout</div><div>✓ Studio identity & cover image</div><div>✓ Memories presented elegantly</div></div></div>
+</div></div><div class="center" style="margin-top:28px"><a class="btn" href="#contact">Create Your Gallery →</a></div>
+</div></section>
 
 <!-- BRANDING & EVENT INQUIRY -->
-<section class="section" style="background:#fff" id="branding">
-  <div class="container">
-    <div class="center" style="margin-bottom:45px">
-      <div class="small-label">BRAND & CLIENT EXPERIENCE</div>
-      <h2 class="heading">Make every gallery<br>a <span class="gold">beautiful experience.</span></h2>
-      <p class="sub">Showcase your photography with a beautiful presentation and a simple way for clients to connect.</p>
-    </div>
-    <div class="two-cards">
-      <div class="info-card">
-        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=80" alt="Wedding photography branding">
-        <div class="info-body">
-          <div class="small-label">BRAND IDENTITY</div>
-          <h3>Studio Branding</h3>
-          <p>Present your work with a memorable photography studio name, a gallery cover and a consistent visual identity.</p>
-          <a href="#contact">Get Started →</a>
-        </div>
-      </div>
-      <div class="info-card">
-        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Event client inquiry">
-        <div class="info-body">
-          <div class="small-label">CLIENT CONNECTION</div>
-          <h3>Event Inquiries</h3>
-          <p>Give visitors a simple way to enquire about photography, event coverage, bookings and future sessions.</p>
-          <a href="#contact">Contact Studio →</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="section" id="branding"><div class="container">
+<div class="center" style="margin-bottom:45px"><div class="small-label">BRAND & CLIENT EXPERIENCE</div><h2 class="heading">Make every gallery<br>a <span class="gold">beautiful experience.</span></h2><p class="sub">Showcase your photography with a beautiful presentation and a simple way for clients to connect.</p></div>
+<div class="two-cards">
+<div class="info-card"><img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=900&q=80" alt="Wedding photography branding"><div class="info-body"><div class="small-label">BRAND IDENTITY</div><h3>Studio Branding</h3><p>Present your work with a memorable photography studio name, a gallery cover and a consistent visual identity.</p><a href="#contact">Get Started →</a></div></div>
+<div class="info-card"><img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=80" alt="Event client inquiry"><div class="info-body"><div class="small-label">CLIENT CONNECTION</div><h3>Event Inquiries</h3><p>Give visitors a simple way to enquire about photography, event coverage, bookings and future sessions.</p><a href="#contact">Contact Studio →</a></div></div>
+</div></div></section>
 
 <!-- PLATFORM -->
-<section class="section" id="platform">
-  <div class="container">
-    <div class="center" style="margin-bottom:40px">
-      <div class="small-label">PHOTOGRAPHY PLATFORM</div>
-      <h2 class="heading">Everything for your<br><span class="gold">photography journey.</span></h2>
-      <p class="sub">Photo galleries, selection, highlights and event memories in one place.</p>
-    </div>
-
-    <div class="platform-grid">
-      <div class="platform-card">
-        <img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=80" alt="Photo highlights">
-        <div class="platform-card-body">
-          <div class="small-label">PHOTO HIGHLIGHTS</div>
-          <h3>Beautiful Event Collections</h3>
-          <p>Showcase your event with highlights, favorite photos and curated collections that tell a story.</p>
-          <a href="#gallery">Explore Collections →</a>
-        </div>
-      </div>
-      <div class="platform-card">
-        <img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=1000&q=80" alt="Live event photos">
-        <div class="platform-card-body">
-          <div class="small-label">LIVE EVENT PHOTOS</div>
-          <h3>Share the Moments</h3>
-          <p>Bring event memories together in a gallery guests can browse and enjoy after the celebration.</p>
-          <a href="#contact">Learn More →</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="section" id="platform"><div class="container">
+<div class="center" style="margin-bottom:40px"><div class="small-label">PHOTOGRAPHY PLATFORM</div><h2 class="heading">Everything for your<br><span class="gold">photography journey.</span></h2><p class="sub">Photo galleries, selection, highlights and event memories in one place.</p></div>
+<div class="platform-grid">
+<div class="platform-card"><img src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=80" alt="Photo highlights"><div class="platform-card-body"><div class="small-label">PHOTO HIGHLIGHTS</div><h3>Beautiful Event Collections</h3><p>Showcase your event with highlights, favorite photos and curated collections that tell a story.</p><a href="#gallery">Explore Collections →</a></div></div>
+<div class="platform-card"><img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=1000&q=80" alt="Live event photos"><div class="platform-card-body"><div class="small-label">LIVE EVENT PHOTOS</div><h3>Share the Moments</h3><p>Bring event memories together in a gallery guests can browse and enjoy after the celebration.</p><a href="#contact">Learn More →</a></div></div>
+</div></div></section>
 
 <!-- GALLERY EXTRAS -->
-<section class="section" id="extras" style="background:#fafafa">
-  <div class="container">
-    <div class="center" style="margin-bottom:45px">
-      <div class="small-label">GALLERY EXTRAS</div>
-      <h2 class="heading">More ways to share<br><span class="gold">every memory.</span></h2>
-      <p class="sub">Explore convenient ideas for sharing event memories with guests and family.</p>
-    </div>
-
-    <div class="extras-grid">
-      <div class="extra-card">
-        <img src="https://images.unsplash.com/photo-1520857014577-2c5f8e6a9b13?auto=format&fit=crop&w=900&q=80" alt="Share photos on phone">
-        <div class="info-body">
-          <div class="small-label">ON THEIR PHONE</div>
-          <h3>Easy Photo Sharing</h3>
-          <p>Share an online gallery link so guests can browse memories on their phones.</p>
-        </div>
-      </div>
-      <div class="extra-card">
-        <img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=900&q=80" alt="Guest photos">
-        <div class="info-body">
-          <div class="small-label">FROM THE CROWD</div>
-          <h3>Guest Photo Collection</h3>
-          <p>Bring guest memories and event photos together in a shared collection.</p>
-        </div>
-      </div>
-      <div class="extra-card">
-        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Mobile gallery">
-        <div class="info-body">
-          <div class="small-label">ON THEIR HOME SCREEN</div>
-          <h3>Mobile-Friendly Gallery</h3>
-          <p>Enjoy a photo gallery experience designed to work beautifully on mobile screens.</p>
-        </div>
-      </div>
-      <div class="extra-card">
-        <img src="https://images.unsplash.com/photo-1511772123-5d2b3b7c3c4c?auto=format&fit=crop&w=900&q=80" alt="QR photo gallery">
-        <div class="info-body">
-          <div class="small-label">ON EVERY INVITE</div>
-          <h3>QR Gallery Access</h3>
-          <p>Make it easy for guests to open an event gallery through a QR code.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="section" id="extras" style="background:#fafafa"><div class="container">
+<div class="center" style="margin-bottom:45px"><div class="small-label">GALLERY EXTRAS</div><h2 class="heading">More ways to share<br><span class="gold">every memory.</span></h2><p class="sub">Explore convenient ideas for sharing event memories with guests and family.</p></div>
+<div class="extras-grid">
+<div class="extra-card"><img src="https://images.unsplash.com/photo-1520857014577-2c5f8e6a9b13?auto=format&fit=crop&w=900&q=80" alt="Share photos on phone"><div class="info-body"><div class="small-label">ON THEIR PHONE</div><h3>Easy Photo Sharing</h3><p>Share an online gallery link so guests can browse memories on their phones.</p></div></div>
+<div class="extra-card"><img src="https://images.unsplash.com/photo-1511285560929-80b456fe3e9d?auto=format&fit=crop&w=900&q=80" alt="Guest photos"><div class="info-body"><div class="small-label">FROM THE CROWD</div><h3>Guest Photo Collection</h3><p>Bring guest memories and event photos together in a shared collection.</p></div></div>
+<div class="extra-card"><img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=80" alt="Mobile gallery"><div class="info-body"><div class="small-label">ON THEIR HOME SCREEN</div><h3>Mobile-Friendly Gallery</h3><p>Enjoy a photo gallery experience designed to work beautifully on mobile screens.</p></div></div>
+<div class="extra-card"><img src="https://images.unsplash.com/photo-1511772123-5d2b3b7c3c4c?auto=format&fit=crop&w=900&q=80" alt="QR photo gallery"><div class="info-body"><div class="small-label">ON EVERY INVITE</div><h3>QR Gallery Access</h3><p>Make it easy for guests to open an event gallery through a QR code.</p></div></div>
+</div></div></section>
 
 <!-- TV GALLERY -->
-<section class="tv-section" id="tv">
-  <div class="container">
-    <div class="small-label">PHOTO GALLERY ON THE BIG SCREEN</div>
-    <h2>Your photos, on their<br><span class="gold">living room TV.</span></h2>
-    <p>Enjoy your favorite event memories on a bigger screen.
-      Turn your special moments into a beautiful slideshow experience.</p>
-    <a class="btn" href="#gallery">Explore Memories →</a>
-    <a href="#contact" style="font-size:12px;margin-left:14px">Learn More ↗</a>
-    <div class="tv-screen">
-      <h3>SS PHOTOGRAPHY <span>✦</span></h3>
-    </div>
-  </div>
-</section>
+<section class="tv-section" id="tv"><div class="container">
+<div class="small-label">PHOTO GALLERY ON THE BIG SCREEN</div><h2>Your photos, on their<br><span class="gold">living room TV.</span></h2>
+<p>Enjoy your favorite event memories on a bigger screen. Turn your special moments into a beautiful slideshow experience.</p>
+<a class="btn" href="#gallery">Explore Memories →</a><a href="#contact" style="font-size:12px;margin-left:14px">Learn More ↗</a>
+<div class="tv-screen"><h3>SS PHOTOGRAPHY <span>✦</span></h3></div>
+</div></section>
 
-<!-- CONTACT CTA -->
-<section class="contact-section" id="contact">
-  <div class="container">
-    <div class="contact-box">
-      <div class="small-label">LET'S CAPTURE YOUR MOMENTS</div>
-      <h2>Every moment deserves<br><span class="gold">to be remembered.</span></h2>
-      <p>Discover our photography galleries, explore event collections or contact SS PHOTOGRAPHY to enquire about your special event.</p>
-      <a class="btn" href="mailto:ssphotography@example.com?subject=Photography%20Enquiry">Contact SS Photography →</a>
-    </div>
-  </div>
-</section>
+<!-- CONTACT -->
+<section class="contact-section" id="contact"><div class="container">
+<div class="contact-box"><div class="small-label">LET'S CAPTURE YOUR MOMENTS</div><h2>Every moment deserves<br><span class="gold">to be remembered.</span></h2>
+<p>Discover our photography galleries, explore event collections or contact SS PHOTOGRAPHY to enquire about your special event.</p>
+<a class="btn" href="mailto:ssphotography@example.com?subject=Photography%20Enquiry">Contact SS Photography →</a>
+</div></div></section>
 
 <!-- FOOTER -->
-<footer class="footer">
-  <div class="container">
-    <div class="footer-top">
-      <div>
-        <a href="#home" class="logo">SS <span>PHOTOGRAPHY</span></a>
-        <p>Capturing moments. Creating memories.<br>Every photograph tells a story.</p>
-      </div>
-      <div class="footer-links">
-        <a href="#home">Home</a>
-        <a href="#gallery">Gallery</a>
-        <a href="#features">Features</a>
-        <a href="#online-gallery">Online Gallery</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <div>© <span id="year"></span> SS PHOTOGRAPHY. All rights reserved.</div>
-      <span>Made with ♥ for beautiful memories</span>
-    </div>
-  </div>
-</footer>
+<footer class="footer"><div class="container">
+<div class="footer-top"><div><a href="#home" class="logo">SS <span>PHOTOGRAPHY</span></a><p>Capturing moments. Creating memories.<br>Every photograph tells a story.</p></div>
+<div class="footer-links"><a href="#home">Home</a><a href="#gallery">Gallery</a><a href="#features">Features</a><a href="#online-gallery">Online Gallery</a><a href="#contact">Contact</a></div>
+</div>
+<div class="footer-bottom"><div>© <span id="year"></span> SS PHOTOGRAPHY. All rights reserved.</div><span>Made with ♥ for beautiful memories</span></div>
+</div></footer>
 
-<!-- Floating WhatsApp placeholder button -->
 <a href="#contact" class="whatsapp" aria-label="Contact">✆</a>
 
 <script>
 document.getElementById("year").textContent=new Date().getFullYear();
-
 const menuBtn=document.getElementById("menuBtn");
 const mobileMenu=document.getElementById("mobileMenu");
-
-menuBtn.addEventListener("click",()=>{
-  mobileMenu.classList.toggle("open");
-});
-
+menuBtn.addEventListener("click",()=>mobileMenu.classList.toggle("open"));
 mobileMenu.querySelectorAll("a").forEach(link=>{
-  link.addEventListener("click",()=>{
-    mobileMenu.classList.remove("open");
-  });
+ link.addEventListener("click",()=>mobileMenu.classList.remove("open"));
 });
 </script>
-
 </body>
 </html>
